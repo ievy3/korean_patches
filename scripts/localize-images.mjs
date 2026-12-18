@@ -42,7 +42,16 @@ for (const slug of await readdir(projectsDir)) {
   // 원작 패키지 그림(.game-cover)은 official-cover, 그 밖의 그림은 external-1, external-2 … 로 저장합니다.
   const images = [...html.matchAll(/<img\b[^>]*\ssrc="(https?:\/\/[^"]+)"[^>]*>/gi)];
   const original = html;
+  // 이미 저장된 external-N 다음 번호부터 씁니다. 1부터 다시 세면 예전에 저장한 그림을 덮어씁니다.
   let other = 0;
+  try {
+    for (const name of await readdir(path.join(root, "assets/images", slug))) {
+      const match = name.match(/^external-(\d+)\./);
+      if (match) other = Math.max(other, Number(match[1]));
+    }
+  } catch {
+    // 아직 그림 폴더가 없는 프로젝트입니다.
+  }
   for (const [tag, source] of images) {
     const url = decodeAttr(source);
     try {

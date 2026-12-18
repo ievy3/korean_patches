@@ -58,6 +58,11 @@ function escapeXml(value = "") {
     .replace(/"/g, "&quot;");
 }
 
+// <title>에서 읽은 글자를 속성값에 넣을 때 따옴표가 속성을 끊지 않게 합니다.
+function attr(value = "") {
+  return value.replace(/"/g, "&quot;");
+}
+
 function absolute(src) {
   if (/^https?:\/\//.test(src)) return src;
   return siteUrl + (src.startsWith("/") ? src : "/" + src);
@@ -118,12 +123,12 @@ function headMeta(page, info) {
     ["feed", `<link rel="alternate" type="application/atom+xml" title="${siteName} 작업일지" href="/korean_patches/feed.xml">`, /application\/atom\+xml/i],
     ["og:type", `<meta property="og:type" content="${ogType}">`, /property="og:type"/i],
     ["og:site_name", `<meta property="og:site_name" content="${siteName}">`, /property="og:site_name"/i],
-    ["og:title", `<meta property="og:title" content="${title}">`, /property="og:title"/i],
+    ["og:title", `<meta property="og:title" content="${attr(title)}">`, /property="og:title"/i],
     ["og:description", `<meta property="og:description" content="${description}">`, /property="og:description"/i],
     ["og:url", `<meta property="og:url" content="${url}">`, /property="og:url"/i],
     ["og:image", `<meta property="og:image" content="${image}">`, /property="og:image"/i],
     ["twitter:card", `<meta name="twitter:card" content="summary_large_image">`, /name="twitter:card"/i],
-    ["twitter:title", `<meta name="twitter:title" content="${title}">`, /name="twitter:title"/i],
+    ["twitter:title", `<meta name="twitter:title" content="${attr(title)}">`, /name="twitter:title"/i],
     ["twitter:description", `<meta name="twitter:description" content="${description}">`, /name="twitter:description"/i],
     ["twitter:image", `<meta name="twitter:image" content="${image}">`, /name="twitter:image"/i]
   ].filter(([key]) => key !== "og:description" && key !== "twitter:description" || description);

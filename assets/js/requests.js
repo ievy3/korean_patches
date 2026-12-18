@@ -67,9 +67,22 @@
 
   async function load() {
     try {
-      const r = await fetch(`https://api.github.com/repos/${REPO}/issues?labels=${LABEL}&state=all&per_page=100&sort=created&direction=desc`, { headers: { Accept: "application/vnd.github+json" } });
-      if (!r.ok) throw new Error(r.status);
-      const data = await r.json();
+      // 요청이 100건을 넘어도 빠지지 않게 끝 페이지까지 읽습니다(최대 10쪽).
+      const data = [];
+      for (let page = 1; page <= 10; page += 1) {
+        // 첫 쪽을 못 읽으면 오류로 처리하고, 그 뒤쪽을 못 읽으면 이미 읽은 데까지만 보여 줍니다.
+        let batch;
+        try {
+          const r = await fetch(`https://api.github.com/repos/${REPO}/issues?labels=${LABEL}&state=all&per_page=100&sort=created&direction=desc&page=${page}`, { headers: { Accept: "application/vnd.github+json" } });
+          if (!r.ok) throw new Error(r.status);
+          batch = await r.json();
+        } catch (e) {
+          if (page === 1) throw e;
+          break;
+        }
+        data.push(...batch);
+        if (batch.length < 100) break;
+      }
       items = data.filter(i => !i.pull_request).map(parse);
       fillPlatforms();
       render();

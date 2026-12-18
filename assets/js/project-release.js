@@ -204,8 +204,11 @@
         download.classList.remove("disabled");
       }
 
+      // 릴리스를 이 저장소로 옮기기 전의 다운로드 수(downloadCountOffset)는 GitHub 실시간 수치에 들어 있지 않으므로 더합니다.
+      const archived = asset.name === project.downloadAsset ? Number(project.downloadCountOffset) || 0 : 0;
+      const total = (Number(asset.download_count) || 0) + archived;
       document.querySelectorAll("[data-release-download-count]").forEach(count => {
-        count.textContent = `다운로드 ${(Number(asset.download_count) || 0).toLocaleString("ko-KR")}회`;
+        count.textContent = `다운로드 ${total.toLocaleString("ko-KR")}회`;
       });
     } catch (error) {
       console.warn("Live GitHub release metadata unavailable; keeping generated metadata.", error);

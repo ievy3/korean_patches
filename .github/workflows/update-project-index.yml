@@ -7,6 +7,7 @@ on:
       - "projects/**"
       - "**.html"
       - "assets/data/projects.config.json"
+      - "assets/data/release-archive.json"
       - "scripts/generate-projects.mjs"
       - "scripts/build-site-files.mjs"
       - "scripts/localize-images.mjs"

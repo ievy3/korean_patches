@@ -23,7 +23,9 @@ async function applyReleaseArchive(releases) {
     release.created_at = old.created_at || release.created_at;
     release.published_at = old.published_at || release.published_at;
     for (const asset of release.assets || []) {
-      asset.download_count = (Number(asset.download_count) || 0) + (Number(old.downloads?.[asset.name]) || 0);
+      // 옮기기 전 다운로드 수. 페이지가 GitHub에서 실시간 수치를 다시 읽을 때도 더할 수 있게 따로 남깁니다.
+      asset.archived_download_count = Number(old.downloads?.[asset.name]) || 0;
+      asset.download_count = (Number(asset.download_count) || 0) + asset.archived_download_count;
     }
   }
   return releases;
@@ -241,7 +243,8 @@ for (const project of config) {
     ...(asset ? {
       download: asset.browser_download_url,
       downloadAsset: asset.name,
-      downloadCount: Number(asset.download_count) || 0
+      downloadCount: Number(asset.download_count) || 0,
+      ...(asset.archived_download_count ? { downloadCountOffset: asset.archived_download_count } : {})
     } : {}),
     ...(release ? {
       releaseUrl: release.html_url,
@@ -271,18 +274,30 @@ const listingStamp = project => {
 };
 generated.sort((a, b) => listingStamp(b).localeCompare(listingStamp(a)) || a.title.localeCompare(b.title, "ko"));
 
-await mkdir(path.dirname(outputPath), { recursive: true });
-await writeFile(
-  outputPath,
-  JSON.stringify(
-    {
-      generatedAt: new Date().toISOString(),
-      projects: generated
-    },
-    null,
-    2
-  ) + "\n",
-  "utf8"
-);
+// 내용이 그대로면 파일을 다시 쓰지 않습니다. generatedAt만 바뀌어 3시간마다 빈 커밋이 생기는 것을 막습니다.
+let previous = null;
+try {
+  previous = JSON.parse(await readFile(outputPath, "utf8"));
+} catch {
+  previous = null;
+}
+const unchanged = previous && JSON.stringify(previous.projects) === JSON.stringify(generated);
 
-console.log(`Generated ${generated.length} project entries -> ${path.relative(root, outputPath)}`);
+if (unchanged) {
+  console.log(`Project index unchanged (${generated.length} entries) -> ${path.relative(root, outputPath)} left as is`);
+} else {
+  await mkdir(path.dirname(outputPath), { recursive: true });
+  await writeFile(
+    outputPath,
+    JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        projects: generated
+      },
+      null,
+      2
+    ) + "\n",
+    "utf8"
+  );
+  console.log(`Generated ${generated.length} project entries -> ${path.relative(root, outputPath)}`);
+}

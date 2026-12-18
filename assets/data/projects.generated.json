@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:43:34.057Z",
+  "generatedAt": "2026-12-18T22:00:26.745Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -45,14 +45,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-      "downloadCount": 9,
+      "downloadCount": 10,
       "downloadCountOffset": 8,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
       "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-17T16:37:54Z",
       "updated": "2026-12-18",
       "publicBuilds": 1,
-      "totalDownloads": 9,
+      "totalDownloads": 10,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -64,7 +64,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-          "downloadCount": 9
+          "downloadCount": 10
         }
       ],
       "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
@@ -1533,14 +1533,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-      "downloadCount": 425,
+      "downloadCount": 426,
       "downloadCountOffset": 424,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/judie-v1.0.0",
       "releaseName": "[PSP] 유디의 아틀리에 ～그람나트의 연금술사～ 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-15T12:11:37Z",
       "updated": "2026-11-15",
       "publicBuilds": 1,
-      "totalDownloads": 425,
+      "totalDownloads": 426,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -1552,7 +1552,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-          "downloadCount": 425
+          "downloadCount": 426
         }
       ],
       "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",
@@ -1805,14 +1805,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/conception-v0.9.0/Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
-      "downloadCount": 465,
+      "downloadCount": 466,
       "downloadCountOffset": 464,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception-v0.9.0",
       "releaseName": "[PSP] 컨셉션: 내 아이를 낳아줘 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-11-07T13:14:29Z",
       "updated": "2026-11-07",
       "publicBuilds": 1,
-      "totalDownloads": 465,
+      "totalDownloads": 466,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1824,7 +1824,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/conception-v0.9.0/Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
-          "downloadCount": 465
+          "downloadCount": 466
         }
       ],
       "description": "「별의 자식」을 낳을 수 있는 소녀들과 던전을 탐험하는 PSP 롤플레잉 게임",
@@ -2083,14 +2083,14 @@
       "version": "v0.9.2",
       "download": "https://github.com/ievy3/korean_patches/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-      "downloadCount": 448,
+      "downloadCount": 449,
       "downloadCountOffset": 447,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/shiningblade-v0.9.2",
       "releaseName": "[PSP] 샤이닝 블레이드 한글 패치 v0.9.2",
       "releasePublishedAt": "2026-12-08T12:30:23Z",
       "updated": "2026-12-08",
       "publicBuilds": 2,
-      "totalDownloads": 1083,
+      "totalDownloads": 1084,
       "releaseHistory": [
         {
           "version": "v0.9.2",
@@ -2102,7 +2102,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-          "downloadCount": 448
+          "downloadCount": 449
         },
         {
           "version": "v0.9.0",

@@ -23,55 +23,55 @@
 <details>
 <summary><b>공개 49개</b></summary>
 
-- [영원의 아세리아 -이 대지의 끝에서-](https://ievy3.github.io/korean_patches/projects/eien-no-aselia/) (PSP) — **v1.0.0** · 베타 공개
-- [소울 이터: 배틀 레조넌스](https://ievy3.github.io/korean_patches/projects/soul-eater-battle-resonance/) (PSP) — **v1.0.0** · 베타 공개
-- [마크로스 에이스 프론티어](https://ievy3.github.io/korean_patches/projects/macross-ace-frontier/) (PSP) — **v1.0.0** · 베타 공개
-- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/korean_patches/projects/solfege-sweet-harmony/) (PSP) — **v1.0.4** · 베타 공개
-- [라이트 판타지 II](https://ievy3.github.io/korean_patches/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
-- [산사라 나가 1×2](https://ievy3.github.io/korean_patches/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
-- [샤이닝 블레이드](https://ievy3.github.io/korean_patches/projects/shining-blade/) (PSP) — **v0.9.2** · 베타 공개
-- [카드 마스터: 림사리아의 봉인](https://ievy3.github.io/korean_patches/projects/arcana/) (SFC) — **v1.0.0** · 베타 공개
-- [구루 로직 챔프](https://ievy3.github.io/korean_patches/projects/guru-logi-champ/) (GBA) — **v1.0.0** · 베타 공개
-- [바케모노가타리 포터블](https://ievy3.github.io/korean_patches/projects/bakemonogatari-portable/) (PSP) — **v1.0.0** · 베타 공개
-- [학생회의 일존 Lv.2 포터블](https://ievy3.github.io/korean_patches/projects/seitokai-no-ichizon-lv2-portable/) (PSP) — **v1.0.0** · 베타 공개
 - [12RIVEN -the Ψcliminal of integral-](https://ievy3.github.io/korean_patches/projects/12riven/) (PSP) — **v1.0.0** · 베타 공개
-- [사무라이 에볼루션 앵국 가이스트](https://ievy3.github.io/korean_patches/projects/samurai-evolution-oukoku-geist/) (GBA) — **v1.0.2** · 베타 공개
+- [구루 로직 챔프](https://ievy3.github.io/korean_patches/projects/guru-logi-champ/) (GBA) — **v1.0.0** · 베타 공개
+- [내 여동생이 이렇게 귀여울 리가 없어, 포터블이 계속될 리가 없어](https://ievy3.github.io/korean_patches/projects/oreimo-portable-tsuzuku/) (PSP) — **v1.0.0** · 베타 공개
+- [듀나미스 15](https://ievy3.github.io/korean_patches/projects/dunamis15/) (PSP) — **v1.0.1** · 베타 공개
+- [듀라라라!! 3way standoff -alley-](https://ievy3.github.io/korean_patches/projects/durarara-3way-standoff-alley/) (PSP) — **v0.9.0** · 베타 공개
+- [드래곤 드라이브: 월드 D 브레이크](https://ievy3.github.io/korean_patches/projects/dragon-drive-world-d-break/) (GBA) — **v0.9.0** · 베타 공개
 - [라이트 판타지](https://ievy3.github.io/korean_patches/projects/light-fantasy/) (SFC) — **v0.9.1** · 베타 공개
-- [언체인 블레이즈 렉스](https://ievy3.github.io/korean_patches/projects/unchained-blades-rexx/) (PSP) — **v1.0.0** · 베타 공개
+- [라이트 판타지 II](https://ievy3.github.io/korean_patches/projects/light-fantasy-2/) (SFC) — **v1.0.0** · 베타 공개
+- [마블 얼티밋 얼라이언스](https://ievy3.github.io/korean_patches/projects/marvel-ultimate-alliance/) (PSP) — **v0.9.0** · 베타 공개
+- [마크로스 에이스 프론티어](https://ievy3.github.io/korean_patches/projects/macross-ace-frontier/) (PSP) — **v1.0.0** · 베타 공개
+- [마크로스 트라이앵글 프론티어](https://ievy3.github.io/korean_patches/projects/macross-triangle-frontier/) (PSP) — **v0.9.1** · 베타 공개
+- [매지컬 봉신](https://ievy3.github.io/korean_patches/projects/magical-houshin/) (GBA) — **v0.9.0** · 베타 공개
 - [무쌍 오로치 2 스페셜](https://ievy3.github.io/korean_patches/projects/musou-orochi2-special/) (PSP) — **v0.9.1** · 베타 공개
 - [미래일기 -13번째 일기 소유자- Re:write](https://ievy3.github.io/korean_patches/projects/mirai-nikki-13th-rewrite/) (PSP) — **v1.0.3** · 베타 공개
-- [샤이닝 하츠](https://ievy3.github.io/korean_patches/projects/shining-hearts/) (PSP) — **v0.9.2** · 베타 공개
-- [코드:18](https://ievy3.github.io/korean_patches/projects/code-18/) (PSP) — **v1.0.0** · 베타 공개
-- [드래곤 드라이브: 월드 D 브레이크](https://ievy3.github.io/korean_patches/projects/dragon-drive-world-d-break/) (GBA) — **v0.9.0** · 베타 공개
-- [F-ZERO 클라이맥스](https://ievy3.github.io/korean_patches/projects/f-zero-climax/) (GBA) — **v1.0.0** · 베타 공개
-- [듀나미스 15](https://ievy3.github.io/korean_patches/projects/dunamis15/) (PSP) — **v1.0.1** · 베타 공개
-- [비오라트의 아틀리에](https://ievy3.github.io/korean_patches/projects/atelier-viorate/) (PSP) — **v1.0.1** · 베타 공개
-- [마크로스 트라이앵글 프론티어](https://ievy3.github.io/korean_patches/projects/macross-triangle-frontier/) (PSP) — **v0.9.1** · 베타 공개
-- [유디의 아틀리에](https://ievy3.github.io/korean_patches/projects/atelier-judie/) (PSP) — **v1.0.0** · 베타 공개
+- [바케모노가타리 포터블](https://ievy3.github.io/korean_patches/projects/bakemonogatari-portable/) (PSP) — **v1.0.0** · 베타 공개
 - [봄버맨 제터스](https://ievy3.github.io/korean_patches/projects/bomberman-jetters/) (GBA) — **v1.0.0** · 베타 공개
-- [토마토 어드벤처](https://ievy3.github.io/korean_patches/projects/tomato-adventure/) (GBA) — **v1.0.0** · 베타 공개
-- [컨셉션: 내 아이를 낳아줘](https://ievy3.github.io/korean_patches/projects/conception/) (PSP) — **v0.9.0** · 베타 공개
-- [매지컬 봉신](https://ievy3.github.io/korean_patches/projects/magical-houshin/) (GBA) — **v0.9.0** · 베타 공개
-- [샤이닝 아크](https://ievy3.github.io/korean_patches/projects/shining-ark/) (PSP) — **v0.9.0** · 베타 공개
-- [신 우리들의 태양: 역습의 사바타](https://ievy3.github.io/korean_patches/projects/shin-bokura-no-taiyou/) (GBA) — **v0.9.4** · 베타 공개
-- [마블 얼티밋 얼라이언스](https://ievy3.github.io/korean_patches/projects/marvel-ultimate-alliance/) (PSP) — **v0.9.0** · 베타 공개
-- [GTA 신다코 크로니클](https://ievy3.github.io/korean_patches/projects/gta-sindacco-chronicles/) (PSP) — **v0.9.0** · 베타 공개
+- [비오라트의 아틀리에](https://ievy3.github.io/korean_patches/projects/atelier-viorate/) (PSP) — **v1.0.1** · 베타 공개
+- [사무라이 에볼루션 앵국 가이스트](https://ievy3.github.io/korean_patches/projects/samurai-evolution-oukoku-geist/) (GBA) — **v1.0.2** · 베타 공개
 - [사쿠라장의 애완 그녀](https://ievy3.github.io/korean_patches/projects/sakurasou-no-pet-na-kanojo/) (PSP) — **v0.9.0** · 베타 공개
-- [크로노아 히어로즈: 전설의 스타 메달](https://ievy3.github.io/korean_patches/projects/klonoa-heroes/) (GBA) — **v1.0.1** · 베타 공개
-- [Shadow of Memories](https://ievy3.github.io/korean_patches/projects/shadow-of-memories/) (PSP) — **v0.9.1** · 베타 공개
-- [듀라라라!! 3way standoff -alley-](https://ievy3.github.io/korean_patches/projects/durarara-3way-standoff-alley/) (PSP) — **v0.9.0** · 베타 공개
-- [Never 7: The End of Infinity](https://ievy3.github.io/korean_patches/projects/never7/) (PSP) — **v0.9.0** · 베타 공개
-- [Magical Vacation](https://ievy3.github.io/korean_patches/projects/magical-vacation/) (GBA) — **v0.9.0** · 베타 공개
-- [내 여동생이 이렇게 귀여울 리가 없어, 포터블이 계속될 리가 없어](https://ievy3.github.io/korean_patches/projects/oreimo-portable-tsuzuku/) (PSP) — **v1.0.0** · 베타 공개
 - [사키 아치가편 포터블](https://ievy3.github.io/korean_patches/projects/saki-achiga-portable/) (PSP) — **v0.9.0-rc7** · 베타 공개
-- [탐정 진구지 사부로: 재와 다이아몬드](https://ievy3.github.io/korean_patches/projects/jinguji-ashes-and-diamonds/) (PSP) — **v0.9.0** · 베타 공개
 - [사키 포터블](https://ievy3.github.io/korean_patches/projects/saki-portable/) (PSP) — **v0.9.5** · 베타 공개
-- [Hexyz Force](https://ievy3.github.io/korean_patches/projects/hexyz-force/) (PSP) — **v0.9.3-beta.1** · 베타 공개
+- [산사라 나가 1×2](https://ievy3.github.io/korean_patches/projects/sansara-naga-1-2/) (GBA) — **v1.0.0** · 베타 공개
+- [샤이닝 블레이드](https://ievy3.github.io/korean_patches/projects/shining-blade/) (PSP) — **v0.9.2** · 베타 공개
+- [샤이닝 아크](https://ievy3.github.io/korean_patches/projects/shining-ark/) (PSP) — **v0.9.0** · 베타 공개
+- [샤이닝 하츠](https://ievy3.github.io/korean_patches/projects/shining-hearts/) (PSP) — **v0.9.2** · 베타 공개
+- [소울 이터: 배틀 레조넌스](https://ievy3.github.io/korean_patches/projects/soul-eater-battle-resonance/) (PSP) — **v1.0.0** · 베타 공개
+- [솔페쥬 ~Sweet harmony~](https://ievy3.github.io/korean_patches/projects/solfege-sweet-harmony/) (PSP) — **v1.0.4** · 베타 공개
+- [신 우리들의 태양: 역습의 사바타](https://ievy3.github.io/korean_patches/projects/shin-bokura-no-taiyou/) (GBA) — **v0.9.4** · 베타 공개
+- [언체인 블레이즈 렉스](https://ievy3.github.io/korean_patches/projects/unchained-blades-rexx/) (PSP) — **v1.0.0** · 베타 공개
+- [영원의 아세리아 -이 대지의 끝에서-](https://ievy3.github.io/korean_patches/projects/eien-no-aselia/) (PSP) — **v1.0.0** · 베타 공개
+- [유디의 아틀리에](https://ievy3.github.io/korean_patches/projects/atelier-judie/) (PSP) — **v1.0.0** · 베타 공개
+- [카드 마스터: 림사리아의 봉인](https://ievy3.github.io/korean_patches/projects/arcana/) (SFC) — **v1.0.0** · 베타 공개
+- [컨셉션: 내 아이를 낳아줘](https://ievy3.github.io/korean_patches/projects/conception/) (PSP) — **v0.9.0** · 베타 공개
+- [코드:18](https://ievy3.github.io/korean_patches/projects/code-18/) (PSP) — **v1.0.0** · 베타 공개
+- [크로노아 히어로즈: 전설의 스타 메달](https://ievy3.github.io/korean_patches/projects/klonoa-heroes/) (GBA) — **v1.0.1** · 베타 공개
+- [탐정 진구지 사부로: 재와 다이아몬드](https://ievy3.github.io/korean_patches/projects/jinguji-ashes-and-diamonds/) (PSP) — **v0.9.0** · 베타 공개
+- [토마토 어드벤처](https://ievy3.github.io/korean_patches/projects/tomato-adventure/) (GBA) — **v1.0.0** · 베타 공개
+- [학생회의 일존 Lv.2 포터블](https://ievy3.github.io/korean_patches/projects/seitokai-no-ichizon-lv2-portable/) (PSP) — **v1.0.0** · 베타 공개
 - [환상수호전 이어지는 백 년의 시간](https://ievy3.github.io/korean_patches/projects/genso-suikoden-100-years/) (PSP) — **v0.9.0** · 베타 공개
+- [F-ZERO 클라이맥스](https://ievy3.github.io/korean_patches/projects/f-zero-climax/) (GBA) — **v1.0.0** · 베타 공개
 - [Generation of Chaos 6](https://ievy3.github.io/korean_patches/projects/generation-of-chaos-6/) (PSP) — **v0.9.0** · 베타 공개
-- [Summon Night 5](https://ievy3.github.io/korean_patches/projects/summon-night-5/) (PSP) — **v0.9.0** · 베타 공개
-- [Sol Trigger](https://ievy3.github.io/korean_patches/projects/sol-trigger/) (PSP) — **v0.9.3** · 베타 공개
+- [GTA 신다코 크로니클](https://ievy3.github.io/korean_patches/projects/gta-sindacco-chronicles/) (PSP) — **v0.9.0** · 베타 공개
 - [Gungnir](https://ievy3.github.io/korean_patches/projects/gungnir/) (PSP) — **v0.9.0** · 베타 공개
+- [Hexyz Force](https://ievy3.github.io/korean_patches/projects/hexyz-force/) (PSP) — **v0.9.3-beta.1** · 베타 공개
+- [Magical Vacation](https://ievy3.github.io/korean_patches/projects/magical-vacation/) (GBA) — **v0.9.0** · 베타 공개
+- [Never 7: The End of Infinity](https://ievy3.github.io/korean_patches/projects/never7/) (PSP) — **v0.9.0** · 베타 공개
+- [Shadow of Memories](https://ievy3.github.io/korean_patches/projects/shadow-of-memories/) (PSP) — **v0.9.1** · 베타 공개
+- [Sol Trigger](https://ievy3.github.io/korean_patches/projects/sol-trigger/) (PSP) — **v0.9.3** · 베타 공개
+- [Summon Night 5](https://ievy3.github.io/korean_patches/projects/summon-night-5/) (PSP) — **v0.9.0** · 베타 공개
 
 </details>
 

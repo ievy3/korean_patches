@@ -13,8 +13,10 @@ on:
       - "scripts/build-light-theme.mjs"
       - "assets/css/**"
       - ".github/workflows/update-project-index.yml"
-  # 릴리스는 ievy3/ievy3.github.io 저장소에 올라가므로 release 이벤트가 이 저장소로 오지 않습니다.
-  # 대신 3시간마다 릴리스·다운로드 수를 다시 읽습니다. 바로 반영하려면 Actions에서 수동 실행하세요.
+  # 릴리스는 이 저장소(ievy3/korean_patches)에 올립니다. 릴리스가 바뀌면 바로 다시 만듭니다.
+  release:
+    types: [published, edited, deleted]
+  # 다운로드 수는 3시간마다 다시 읽습니다. 바로 반영하려면 Actions에서 수동 실행하세요.
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:

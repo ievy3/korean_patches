@@ -4,7 +4,7 @@ import path from "node:path";
 const root = process.cwd();
 const configPath = path.join(root, "assets/data/projects.config.json");
 const outputPath = path.join(root, "assets/data/projects.generated.json");
-const defaultReleaseRepository = "ievy3/ievy3.github.io"; // 릴리스는 계속 ievy3.github.io 저장소에 올립니다.
+const defaultReleaseRepository = "ievy3/korean_patches"; // 릴리스는 이 저장소(ievy3/korean_patches)에 올립니다.
 const token = process.env.GITHUB_TOKEN || "";
 
 function stripHtml(value = "") {

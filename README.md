@@ -10,7 +10,7 @@
 - 날짜별 작업일지
 - 패치 적용 안내
 - 공개 검수판 및 배포 이력
-- GitHub Releases를 통한 패처 배포 (패처 파일은 기존과 같이 [ievy3/ievy3.github.io Releases](https://github.com/ievy3/ievy3.github.io/releases)에 올립니다)
+- GitHub Releases를 통한 패처 배포 (패처 파일은 이 저장소의 [Releases](https://github.com/ievy3/korean_patches/releases)에 올립니다)
 
 게임별로 별도의 공개 소스 저장소를 운영하는 것을 기본 방식으로 삼지 않습니다. 개발용 도구, 역공학 자료, 원본 파생 데이터, 내부 번역 작업 파일과 중간 산출물은 로컬 개발 작업 공간에서 관리하며 공개 허브에는 필요한 결과와 기록만 선별해 반영합니다.
 

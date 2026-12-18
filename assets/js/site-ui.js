@@ -59,7 +59,7 @@
   var downloadLink = dockItem(nav,'download','다운로드','/korean_patches/#patches');
   downloadLink.hidden = true;
   var reportLink = dockItem(nav,'report','오류 제보',
-    projectBase ? projectBase + '#support' : 'https://github.com/ievy3/ievy3.github.io/issues/new');
+    projectBase ? projectBase + '#support' : 'https://github.com/ievy3/korean_patches/issues/new');
   if (!projectBase) {reportLink.target='_blank';reportLink.rel='noopener noreferrer';}
   // 밝은/어두운 화면 전환. 선택은 이 브라우저에만 저장되고, 첫 화면은 각 페이지 <head>의 짧은 스크립트가 적용합니다.
   var themeButton = dockItem(nav,'sun','밝은 화면',null);

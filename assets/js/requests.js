@@ -1,5 +1,5 @@
 (() => {
-  const REPO = "ievy3/ievy3.github.io";
+  const REPO = "ievy3/korean_patches";
   const LABEL = "patch-request";
   const STATUS_LABELS = { "status:검토중": "검토 중", "status:예정": "예정", "status:완료": "완료", "status:보류": "보류" };
   const $ = id => document.getElementById(id);

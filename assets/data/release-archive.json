@@ -1,0 +1,644 @@
+{
+  "12riven-v1.0.0": {
+    "created_at": "2026-11-28T23:38:21Z",
+    "downloads": {
+      "12RIVEN_KO_Korean_v1.0.0.xdelta": 35,
+      "Noctil_Patchworks_Offline_12RIVEN_KO_v1.0.0.zip": 233,
+      "SHA256SUMS.txt": 9
+    },
+    "published_at": "2026-11-29T02:44:53Z"
+  },
+  "GOC6-v0.9.0": {
+    "created_at": "2026-10-03T07:45:11Z",
+    "downloads": {
+      "Galmuri11-OFL.txt": 10,
+      "Generation_of_Chaos_6_Korean_v0.9.0.xdelta": 59,
+      "Noctil_Patchworks_Offline_GOC6_v0.9.0.zip": 744,
+      "NotoSansKR-OFL.txt": 10,
+      "NotoSerifKR-OFL.txt": 10,
+      "Pretendard-OFL.txt": 9,
+      "SHA256SUMS.txt": 14,
+      "default.txt": 13,
+      "xdelta-LICENSE.txt": 8
+    },
+    "published_at": "2026-10-03T07:45:14Z"
+  },
+  "JingujiAD-v0.9.0": {
+    "created_at": "2026-10-09T01:58:12Z",
+    "downloads": {
+      "SHA256SUMS.txt": 17,
+      "TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip": 1050,
+      "TJS_HaiToDiamond_Korean_v0.9.0.xdelta": 65
+    },
+    "published_at": "2026-10-09T03:02:35Z"
+  },
+  "SN5-v0.7.0": {
+    "created_at": "2026-09-28T11:38:08Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_SN5_v0.7.0.zip": 574,
+      "default.txt": 10,
+      "xdelta-LICENSE.txt": 9
+    },
+    "published_at": "2026-09-28T11:55:53Z"
+  },
+  "SN5-v0.9.0": {
+    "created_at": "2026-10-01T14:57:32Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_SN5_v0.9.0.zip": 764,
+      "SHA256SUMS.txt": 12,
+      "Summon_Night_5_Korean_v0.9.0.xdelta": 44,
+      "Summon_Night_5_Korean_v0.9.0_B.xdelta": 32,
+      "default.txt": 14,
+      "xdelta-LICENSE.txt": 10
+    },
+    "published_at": "2026-10-01T15:02:39Z"
+  },
+  "SuikodenTHT-v0.9.0": {
+    "created_at": "2026-10-03T07:23:51Z",
+    "downloads": {
+      "NanumGothic-OFL.txt": 13,
+      "Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip": 981,
+      "NotoSansKR-OFL.txt": 12,
+      "NotoSerifKR-OFL.txt": 10,
+      "Pretendard-LICENSE.txt": 13,
+      "SHA256SUMS.txt": 14,
+      "Suikoden_THT_Korean_v0.9.0.xdelta": 76,
+      "default.txt": 16,
+      "xdelta-LICENSE.txt": 11
+    },
+    "published_at": "2026-10-03T07:27:19Z"
+  },
+  "aselia-v1.0.0": {
+    "created_at": "2026-12-17T09:12:26Z",
+    "downloads": {
+      "Eien_no_Aselia_Korean_v1.0.0.xdelta": 5,
+      "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip": 8,
+      "SHA256SUMS.txt": 3
+    },
+    "published_at": "2026-12-17T16:37:54Z"
+  },
+  "bakemono-v1.0.0": {
+    "created_at": "2026-12-01T00:50:45Z",
+    "downloads": {
+      "Bakemonogatari_Portable_KO_Korean_v1.0.0.xdelta": 42,
+      "Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip": 266,
+      "SHA256SUMS.txt": 13
+    },
+    "published_at": "2026-12-01T05:28:12Z"
+  },
+  "cardmaster-v1.0.0": {
+    "created_at": "2026-12-01T13:09:36Z",
+    "downloads": {
+      "Card_Master_Korean_v1.0.0.bps": 152,
+      "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip": 304,
+      "SHA256SUMS.txt": 20
+    },
+    "published_at": "2026-12-02T14:24:16Z"
+  },
+  "code18-v1.0.0": {
+    "created_at": "2026-11-20T23:57:57Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_code18_ko_v1.0.0.zip": 289,
+      "SHA256SUMS.txt": 17,
+      "code18_ko_Korean_v1.0.0.xdelta": 54
+    },
+    "published_at": "2026-11-21T08:10:46Z"
+  },
+  "conception-v0.9.0": {
+    "created_at": "2026-11-07T10:50:05Z",
+    "downloads": {
+      "Conception_Korean_v0.9.0.xdelta": 72,
+      "Noctil_Patchworks_Offline_Conception_v0.9.0.zip": 464,
+      "SHA256SUMS.txt": 16
+    },
+    "published_at": "2026-11-07T13:14:29Z"
+  },
+  "dragondrive-v0.9.0": {
+    "created_at": "2026-11-19T00:19:11Z",
+    "downloads": {
+      "DragonDriveWorldDBreak_KrPatcher_v0.9.0.zip": 447,
+      "SHA256SUMS.txt": 21,
+      "ddwdb_ko_v0.9.0.bps": 64
+    },
+    "published_at": "2026-11-19T16:22:38Z"
+  },
+  "dunamis15-v1.0.1": {
+    "created_at": "2026-11-17T09:33:42Z",
+    "downloads": {
+      "DUNAMIS15_KO_Korean_v1.0.1.xdelta": 49,
+      "Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip": 337,
+      "SHA256SUMS.txt": 13
+    },
+    "published_at": "2026-11-17T11:54:02Z"
+  },
+  "dura-v0.9.0": {
+    "created_at": "2026-10-12T01:11:05Z",
+    "downloads": {
+      "Durarara_3way_standoff_alley_Korean_v0.9.0.xdelta": 40,
+      "Noctil_Patchworks_Offline_Durarara_v0.9.0.zip": 544,
+      "SHA256SUMS.txt": 12,
+      "xdelta3.exe": 9
+    },
+    "published_at": "2026-10-12T15:30:13Z"
+  },
+  "fzero-v1.0.0": {
+    "created_at": "2026-11-18T00:56:04Z",
+    "downloads": {
+      "FZeroClimax_KrPatcher_v1.0.0.zip": 493,
+      "SHA256SUMS.txt": 16,
+      "fzeroclimax_ko_v1.0.0.bps": 66
+    },
+    "published_at": "2026-11-18T07:55:36Z"
+  },
+  "gtasc-v0.9.0": {
+    "created_at": "2026-10-25T09:29:12Z",
+    "downloads": {
+      "GTA-SC_ko_Korean_v0.9.0.xdelta": 27,
+      "Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip": 231
+    },
+    "published_at": "2026-10-25T09:49:09Z"
+  },
+  "gungnir-v0.8.0": {
+    "created_at": "2026-09-20T14:26:58Z",
+    "downloads": {
+      "Noctil_Patchworks_Gungnir_Offline_v0.8.0.exe": 727,
+      "default.txt": 74,
+      "xdelta-LICENSE.txt": 54
+    },
+    "published_at": "2026-09-20T14:38:19Z"
+  },
+  "gungnir-v0.9.0": {
+    "created_at": "2026-09-22T19:54:57Z",
+    "downloads": {
+      "Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe": 547,
+      "default.txt": 16,
+      "xdelta-LICENSE.txt": 11
+    },
+    "published_at": "2026-09-22T20:02:45Z"
+  },
+  "gurulogic-v1.0.0": {
+    "created_at": "2026-11-30T00:06:25Z",
+    "downloads": {
+      "GuruLogicChamp_KrPatcher_v1.0.0.zip": 251,
+      "SHA256SUMS.txt": 12,
+      "gurulogicchamp_ko_v1.0.0.bps": 49
+    },
+    "published_at": "2026-12-01T00:48:32Z"
+  },
+  "hexyz-v0.9.0-beta.1": {
+    "created_at": "2026-09-13T14:51:36Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_v0.9.0-beta.1.zip": 905,
+      "xdelta-LICENSE.txt": 4
+    },
+    "published_at": "2026-09-13T15:25:29Z"
+  },
+  "hexyz-v0.9.1": {
+    "created_at": "2026-09-16T14:06:50Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_v0.9.1-beta.1.zip": 6
+    },
+    "published_at": "2026-09-19T01:05:48Z"
+  },
+  "hexyz-v0.9.2": {
+    "created_at": "2026-09-16T14:06:50Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_v0.9.2-beta.1.zip": 482
+    },
+    "published_at": "2026-09-19T01:11:19Z"
+  },
+  "hexyz-v0.9.3": {
+    "created_at": "2026-10-05T15:21:20Z",
+    "downloads": {
+      "Hexyz_Force_Korean_UMD_savefix.xdelta": 20,
+      "Hexyz_Force_Korean_savefix.xdelta": 22,
+      "Noctil_Patchworks_Offline_v0.9.3-beta.1.zip": 530,
+      "SHA256SUMS.txt": 13,
+      "default.txt": 15,
+      "xdelta-LICENSE.txt": 9
+    },
+    "published_at": "2026-10-06T02:04:52Z"
+  },
+  "houshin-v0.9.0": {
+    "created_at": "2026-11-01T06:21:59Z",
+    "downloads": {
+      "MagicalHoushin_KrPatcher_v0.9.0.zip": 566,
+      "SHA256SUMS.txt": 23
+    },
+    "published_at": "2026-11-01T15:26:38Z"
+  },
+  "ichizon-v1.0.0": {
+    "created_at": "2026-12-01T08:31:26Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip": 199,
+      "SHA256SUMS.txt": 11,
+      "Seitokai_no_Ichizon_Lv2_Korean_v1.0.0.xdelta": 42
+    },
+    "published_at": "2026-12-01T13:07:06Z"
+  },
+  "jetters-v1.0.0": {
+    "created_at": "2026-11-13T23:30:04Z",
+    "downloads": {
+      "BombermanJetters_KrPatcher_v1.0.0.exe": 26,
+      "BombermanJetters_KrPatcher_v1.0.0.zip": 373,
+      "SHA256SUMS.txt": 16,
+      "bj_ko_v1.0.0.bps": 61
+    },
+    "published_at": "2026-11-14T09:51:24Z"
+  },
+  "judie-v1.0.0": {
+    "created_at": "2026-11-14T22:19:40Z",
+    "downloads": {
+      "JudieAtelier_KO_Korean_v1.0.0.xdelta": 62,
+      "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip": 424,
+      "SHA256SUMS.txt": 21
+    },
+    "published_at": "2026-11-15T12:11:37Z"
+  },
+  "kh-v1.0.0": {
+    "created_at": "2026-10-14T23:54:02Z",
+    "downloads": {
+      "KlonoaHeroes_KO_v1.0.zip": 260
+    },
+    "published_at": "2026-10-15T12:22:16Z"
+  },
+  "kh-v1.0.1": {
+    "created_at": "2026-10-16T21:03:58Z",
+    "downloads": {
+      "05_shop.png": 14,
+      "KlonoaHeroes_KO_v1.0.1.zip": 424
+    },
+    "published_at": "2026-10-17T00:25:56Z"
+  },
+  "lightfantasy-v0.9.1": {
+    "created_at": "2026-11-28T01:25:40Z",
+    "downloads": {
+      "Light_Fantasy_Korean_v0.9.1.bps": 183,
+      "Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip": 355,
+      "SHA256SUMS.txt": 20
+    },
+    "published_at": "2026-11-28T09:37:41Z"
+  },
+  "lightfantasy2-v1.0.0": {
+    "created_at": "2026-12-07T00:10:17Z",
+    "downloads": {
+      "Light_Fantasy_II_Korean_v1.0.0.bps": 51,
+      "Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip": 402,
+      "SHA256SUMS.txt": 15
+    },
+    "published_at": "2026-12-07T16:53:05Z"
+  },
+  "macrossace-v1.0.0": {
+    "created_at": "2026-12-15T13:52:27Z",
+    "downloads": {
+      "Macross_Ace_Frontier_Korean_v1.0.0.xdelta": 6,
+      "Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip": 5,
+      "SHA256SUMS.txt": 3
+    },
+    "published_at": "2026-12-16T02:29:35Z"
+  },
+  "macrosstf-v0.9.0": {
+    "created_at": "2026-11-07T21:46:17Z",
+    "downloads": {
+      "Macross_Triangle_Frontier_KOR_Korean_v0.9.0.xdelta": 50,
+      "Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.0.zip": 378,
+      "SHA256SUMS.txt": 18
+    },
+    "published_at": "2026-11-08T06:50:21Z"
+  },
+  "macrosstf-v0.9.1": {
+    "created_at": "2026-11-16T00:14:38Z",
+    "downloads": {
+      "Macross_Triangle_Frontier_KOR_Korean_v0.9.1.xdelta": 46,
+      "Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip": 305,
+      "SHA256SUMS.txt": 14
+    },
+    "published_at": "2026-11-16T13:12:42Z"
+  },
+  "mirai-v1.0.3": {
+    "created_at": "2026-11-21T23:11:10Z",
+    "downloads": {
+      "MiraiNikki_REWRITE_KO_Korean_v1.0.3.xdelta": 41,
+      "Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip": 351,
+      "SHA256SUMS.txt": 10
+    },
+    "published_at": "2026-11-22T16:27:24Z"
+  },
+  "mua-v0.9.0": {
+    "created_at": "2026-10-24T20:44:39Z",
+    "downloads": {
+      "MUA_KO_Korean_v0.9.0.xdelta": 54,
+      "Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip": 434
+    },
+    "published_at": "2026-10-25T03:47:32Z"
+  },
+  "mv-v0.9.0": {
+    "created_at": "2026-10-10T01:41:09Z",
+    "downloads": {
+      "CHANGES.txt": 13,
+      "MagicalVacation_KrPatcher_v0.9.0.zip": 710,
+      "MagicalVacation_ko_v0.9.0.bps": 56,
+      "MagicalVacation_ko_v0.9.0.xdelta": 68,
+      "OFL.txt": 13,
+      "README.txt": 21,
+      "SHA256SUMS.txt": 15,
+      "THIRD_PARTY_NOTICES.txt": 12
+    },
+    "published_at": "2026-10-10T02:48:17Z"
+  },
+  "never7-v0.9.0": {
+    "created_at": "2026-10-10T21:39:45Z",
+    "downloads": {
+      "Never7_Korean_v0.9.0.xdelta": 50,
+      "Noctil_Patchworks_Offline_Never7_v0.9.0.zip": 676,
+      "SHA256SUMS.txt": 13
+    },
+    "published_at": "2026-10-11T00:19:13Z"
+  },
+  "oreimo2-v1.0.0": {
+    "created_at": "2026-10-09T00:46:32Z",
+    "downloads": {
+      "NotoSansKR_OFL.txt": 13,
+      "OreImoDisc2KrPatcher.zip": 767,
+      "README.txt": 23,
+      "SHA256SUMS.txt": 18,
+      "THIRD_PARTY_NOTICES.txt": 12,
+      "oikkwn_disc2_jp_to_kr.xdelta": 68,
+      "xdelta3-3.1.0-source.tar.gz": 9,
+      "xdelta3-GPL-2.0.txt": 10
+    },
+    "published_at": "2026-10-09T01:10:57Z"
+  },
+  "orochi2-v0.9.0": {
+    "created_at": "2026-10-14T21:38:33Z",
+    "downloads": {
+      "Musou_Orochi_2_Special_Korean_v0.9.0.xdelta": 49,
+      "Noctil_Patchworks_Offline_Orochi2_v0.9.0.zip": 726,
+      "SHA256SUMS.txt": 15,
+      "default.md": 14,
+      "default.txt": 14,
+      "xdelta-LICENSE.txt": 14,
+      "xdelta3.exe": 14
+    },
+    "published_at": "2026-10-14T23:09:03Z"
+  },
+  "orochi2-v0.9.1": {
+    "created_at": "2026-11-22T23:34:44Z",
+    "downloads": {
+      "Musou_Orochi_2_Special_Korean_v0.9.1.xdelta": 28,
+      "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip": 286,
+      "SHA256SUMS.txt": 10
+    },
+    "published_at": "2026-11-23T13:20:59Z"
+  },
+  "sabata-v0.9.4": {
+    "created_at": "2026-10-25T20:47:41Z",
+    "downloads": {
+      "Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip": 300,
+      "SHA256SUMS.txt": 18,
+      "bokai3_ko_v0.9.4.bps": 75
+    },
+    "published_at": "2026-10-26T09:47:38Z"
+  },
+  "sakiA-v0.9.0": {
+    "created_at": "2026-10-06T17:14:48Z",
+    "downloads": {
+      "DOSMyungjo-MIT.txt": 13,
+      "Galmuri-OFL.txt": 13,
+      "NeoDunggeunmo-Pro-OFL.txt": 13,
+      "SHA256SUMS.txt": 14,
+      "Saki_Achiga_Korean_Patch_v0.9.0-rc7.zip": 315,
+      "default.txt": 13,
+      "saki_achiga_ko_v0.9.0-rc7.xdelta": 30,
+      "xdelta-LICENSE.txt": 10
+    },
+    "published_at": "2026-10-09T00:16:57Z"
+  },
+  "sakiP-v0.9.5": {
+    "created_at": "2026-10-05T07:49:25Z",
+    "downloads": {
+      "Galmuri-OFL.txt": 11,
+      "NOTICE_fonts_ko.md": 13,
+      "Pretendard-LICENSE.txt": 11,
+      "SHA256SUMS.txt": 12,
+      "Saki_Portable_Korean_Patch_v0.9.5.zip": 538,
+      "default.txt": 11,
+      "saki_portable_ko_v0.9.5.xdelta": 42,
+      "xdelta-LICENSE.txt": 9
+    },
+    "published_at": "2026-10-05T15:07:34Z"
+  },
+  "samuraievo-v1.0.0": {
+    "created_at": "2026-11-29T03:51:14Z",
+    "downloads": {
+      "SHA256SUMS.txt": 10,
+      "SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip": 298,
+      "samuraievolutionoukokugeist_ko_v1.0.2.bps": 59
+    },
+    "published_at": "2026-11-29T05:27:52Z"
+  },
+  "sansara-v1.0.0": {
+    "created_at": "2026-12-07T16:56:43Z",
+    "downloads": {
+      "SHA256SUMS.txt": 10,
+      "SansaraNaga1x2_KrPatcher_v1.0.0.zip": 240,
+      "sansara_ko_v1.0.0.bps": 41
+    },
+    "published_at": "2026-12-07T17:29:36Z"
+  },
+  "shiningark-v0.9.0": {
+    "created_at": "2026-10-31T21:29:52Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip": 834,
+      "SHA256SUMS.txt": 21,
+      "ShiningArk_Korean_v0.9.0.xdelta": 64
+    },
+    "published_at": "2026-11-01T05:39:03Z"
+  },
+  "shiningblade-v0.9.0": {
+    "created_at": "2026-10-30T10:31:59Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_ShiningBlade_v0.9.0.zip": 634,
+      "SHA256SUMS.txt": 29,
+      "ShiningBlade_Korean_v0.9.0.xdelta": 74
+    },
+    "published_at": "2026-10-30T13:50:59Z"
+  },
+  "shiningblade-v0.9.2": {
+    "created_at": "2026-12-08T06:05:12Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip": 447,
+      "SHA256SUMS.txt": 7,
+      "ShiningBlade_Korean_v0.9.2.xdelta": 36
+    },
+    "published_at": "2026-12-08T12:30:23Z"
+  },
+  "shininghearts-v0.9.0": {
+    "created_at": "2026-11-03T00:55:22Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Shining_Hearts_v0.9.0.zip": 507,
+      "SHA256SUMS.txt": 29,
+      "Shining_Hearts_Korean_v0.9.0.xdelta": 56
+    },
+    "published_at": "2026-11-03T14:59:04Z"
+  },
+  "shininghearts-v0.9.1": {
+    "created_at": "2026-11-17T01:51:20Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Shining_Hearts_v0.9.1.zip": 334,
+      "SHA256SUMS.txt": 12,
+      "Shining_Hearts_Korean_v0.9.1.xdelta": 39
+    },
+    "published_at": "2026-11-17T05:37:48Z"
+  },
+  "shininghearts-v0.9.2": {
+    "created_at": "2026-11-23T13:29:55Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Shining_Hearts_v0.9.2.zip": 528,
+      "SHA256SUMS.txt": 16,
+      "Shining_Hearts_Korean_v0.9.2.xdelta": 45
+    },
+    "published_at": "2026-11-23T13:35:38Z"
+  },
+  "solfege-v1.0.2": {
+    "created_at": "2026-12-08T16:27:19Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.2.zip": 56,
+      "SHA256SUMS.txt": 4,
+      "Solfege_Sweet_harmony_Korean_v1.0.2.xdelta": 12
+    },
+    "published_at": "2026-12-08T16:32:39Z"
+  },
+  "solfege-v1.0.3": {
+    "created_at": "2026-12-10T07:36:00Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.3.zip": 34,
+      "SHA256SUMS.txt": 4,
+      "Solfege_Sweet_harmony_Korean_v1.0.3.xdelta": 10
+    },
+    "published_at": "2026-12-10T08:30:17Z"
+  },
+  "solfege-v1.0.4": {
+    "created_at": "2026-12-10T08:30:30Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Solfege_Sweet_harmony_v1.0.4.zip": 153,
+      "SHA256SUMS.txt": 13,
+      "Solfege_Sweet_harmony_Korean_v1.0.4.xdelta": 28
+    },
+    "published_at": "2026-12-10T09:39:57Z"
+  },
+  "soltrigger-v0.9.1": {
+    "created_at": "2026-09-30T16:40:25Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_SolTrigger_v0.9.1.zip": 399,
+      "Noto-OFL.txt": 6,
+      "SHA256SUMS.txt": 9,
+      "Sol_Trigger_Korean_v0.9.1.xdelta": 19,
+      "default.txt": 10,
+      "xdelta-LICENSE.txt": 5
+    },
+    "published_at": "2026-09-30T16:55:52Z"
+  },
+  "soltrigger-v0.9.2": {
+    "created_at": "2026-09-30T17:46:19Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_SolTrigger_v0.9.2.zip": 238,
+      "Noto-OFL.txt": 8,
+      "SHA256SUMS.txt": 9,
+      "Sol_Trigger_Korean_v0.9.2.xdelta": 24,
+      "default.txt": 8,
+      "xdelta-LICENSE.txt": 7
+    },
+    "published_at": "2026-10-01T10:23:47Z"
+  },
+  "soltrigger-v0.9.3": {
+    "created_at": "2026-10-01T10:31:14Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_SolTrigger_v0.9.3.zip": 737,
+      "Noto-OFL.txt": 15,
+      "SHA256SUMS.txt": 16,
+      "Sol_Trigger_Korean_v0.9.3.xdelta": 48,
+      "default.txt": 16,
+      "xdelta-LICENSE.txt": 10
+    },
+    "published_at": "2026-10-01T13:51:21Z"
+  },
+  "som-v0.9.0": {
+    "created_at": "2026-10-13T00:36:15Z",
+    "downloads": {
+      "FONT-LICENSE.txt": 6,
+      "Noctil_Patchworks_Offline_SoM_v0.9.0.zip": 392,
+      "SHA256SUMS.txt": 7,
+      "Shadow_of_Memories_Korean_v0.9.0.xdelta": 24,
+      "default.txt": 7,
+      "xdelta-LICENSE.txt": 6
+    },
+    "published_at": "2026-10-13T13:15:41Z"
+  },
+  "som-v0.9.1": {
+    "created_at": "2026-10-13T22:41:25Z",
+    "downloads": {
+      "CHANGELOG.md": 10,
+      "FONT-LICENSE.txt": 10,
+      "Noctil_Patchworks_Offline_SoM_v0.9.1.zip": 399,
+      "SHA256SUMS.txt": 12,
+      "Shadow_of_Memories_Korean_v0.9.1.xdelta": 42,
+      "default.txt": 10,
+      "xdelta-LICENSE.txt": 7
+    },
+    "published_at": "2026-10-14T11:50:48Z"
+  },
+  "souleater-v1.0.0": {
+    "created_at": "2026-12-16T08:29:37Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip": 7,
+      "SHA256SUMS.txt": 3,
+      "Soul_Eater_Battle_Resonance_Korean_v1.0.0.xdelta": 6
+    },
+    "published_at": "2026-12-16T16:32:23Z"
+  },
+  "spk-v0.9.0": {
+    "created_at": "2026-10-17T20:33:26Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip": 360
+    },
+    "published_at": "2026-10-18T15:08:35Z"
+  },
+  "tomato-v1.0.0": {
+    "created_at": "2026-11-10T01:29:08Z",
+    "downloads": {
+      "SHA256SUMS.txt": 20,
+      "TomatoAdventure_KrPatcher_v1.0.0.zip": 306,
+      "tomato_ko_v1.0.0.bps": 50,
+      "tomato_ko_v1.0.0_altsrc.bps": 41
+    },
+    "published_at": "2026-11-10T12:10:58Z"
+  },
+  "unchained-v1.0.0": {
+    "created_at": "2026-11-25T02:22:25Z",
+    "downloads": {
+      "Noctil_Patchworks_Offline_UnchainBladesReXX_v1.0.0.zip": 326,
+      "SHA256SUMS.txt": 17,
+      "UnchainBladesReXX_Korean_v1.0.0.xdelta": 48
+    },
+    "published_at": "2026-11-25T13:51:11Z"
+  },
+  "viorate-v1.0.0": {
+    "created_at": "2026-11-15T22:46:25Z",
+    "downloads": {
+      "Atelier_Viorate_Korean_v1.0.0.xdelta": 40,
+      "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.0.zip": 228,
+      "SHA256SUMS.txt": 16
+    },
+    "published_at": "2026-11-16T00:12:39Z"
+  },
+  "viorate-v1.0.1": {
+    "created_at": "2026-11-16T13:17:58Z",
+    "downloads": {
+      "Atelier_Viorate_Korean_v1.0.1.xdelta": 52,
+      "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip": 372,
+      "SHA256SUMS.txt": 22
+    },
+    "published_at": "2026-11-16T15:25:03Z"
+  }
+}

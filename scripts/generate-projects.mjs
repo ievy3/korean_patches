@@ -6,6 +6,28 @@ const configPath = path.join(root, "assets/data/projects.config.json");
 const outputPath = path.join(root, "assets/data/projects.generated.json");
 const defaultReleaseRepository = "ievy3/korean_patches"; // 릴리스는 이 저장소(ievy3/korean_patches)에 올립니다.
 const token = process.env.GITHUB_TOKEN || "";
+// 2026-12-18에 릴리스를 ievy3.github.io에서 이 저장소로 옮겼습니다. 옮긴 릴리스는 GitHub에서
+// 게시일이 옮긴 날로, 다운로드 수가 0으로 바뀌므로 원래 게시일과 그때까지의 다운로드 수를 여기서 더합니다.
+const releaseArchivePath = path.join(root, "assets/data/release-archive.json");
+
+async function applyReleaseArchive(releases) {
+  let archive = {};
+  try {
+    archive = JSON.parse(await readFile(releaseArchivePath, "utf8"));
+  } catch {
+    return releases;
+  }
+  for (const release of releases) {
+    const old = archive[release.tag_name];
+    if (!old) continue;
+    release.created_at = old.created_at || release.created_at;
+    release.published_at = old.published_at || release.published_at;
+    for (const asset of release.assets || []) {
+      asset.download_count = (Number(asset.download_count) || 0) + (Number(old.downloads?.[asset.name]) || 0);
+    }
+  }
+  return releases;
+}
 
 function stripHtml(value = "") {
   return value
@@ -40,6 +62,7 @@ async function fetchAllReleases(repository) {
     releases.push(...batch);
     if (batch.length < 100) break;
   }
+  if (repository === defaultReleaseRepository) await applyReleaseArchive(releases);
   return releases;
 }
 

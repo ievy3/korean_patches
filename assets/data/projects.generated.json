@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:36:27.270Z",
+  "generatedAt": "2026-12-18T17:43:34.057Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -1344,14 +1344,14 @@
       "version": "v1.0.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/dunamis15-v1.0.1/Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip",
-      "downloadCount": 339,
+      "downloadCount": 340,
       "downloadCountOffset": 337,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/dunamis15-v1.0.1",
       "releaseName": "[PSP] 듀나미스15 (DUNAMIS15 / デュナミス15) PSP 한글 패치 v1.0.1",
       "releasePublishedAt": "2026-11-17T11:54:02Z",
       "updated": "2026-11-17",
       "publicBuilds": 1,
-      "totalDownloads": 339,
+      "totalDownloads": 340,
       "releaseHistory": [
         {
           "version": "v1.0.1",
@@ -1363,7 +1363,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/dunamis15-v1.0.1/Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_DUNAMIS15_KO_v1.0.1.zip",
-          "downloadCount": 339
+          "downloadCount": 340
         }
       ],
       "description": "5pb의 서스펜스 어드벤처 노벨",
@@ -2159,14 +2159,14 @@
       "version": "v0.9.4",
       "download": "https://github.com/ievy3/korean_patches/releases/download/sabata-v0.9.4/Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
       "downloadAsset": "Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
-      "downloadCount": 301,
+      "downloadCount": 302,
       "downloadCountOffset": 300,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/sabata-v0.9.4",
       "releaseName": "[GBA] 신 우리들의 태양: 역습의 사바타 한글 패치 v0.9.4",
       "releasePublishedAt": "2026-10-26T09:47:38Z",
       "updated": "2026-10-26",
       "publicBuilds": 1,
-      "totalDownloads": 301,
+      "totalDownloads": 302,
       "releaseHistory": [
         {
           "version": "v0.9.4",
@@ -2178,7 +2178,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/sabata-v0.9.4/Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
           "downloadAsset": "Boktai3SabatasCounterattack_KrPatcher_v0.9.4.zip",
-          "downloadCount": 301
+          "downloadCount": 302
         }
       ],
       "description": "태양빛으로 싸우는 코나미의 GBA 태양 액션 RPG, 『우리들의 태양』 시리즈 세 번째 작품",
@@ -2228,14 +2228,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/gtasc-v0.9.0/Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
-      "downloadCount": 232,
+      "downloadCount": 233,
       "downloadCountOffset": 231,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/gtasc-v0.9.0",
       "releaseName": "[PSP] GTA: 신다코 크로니클 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-25T09:49:09Z",
       "updated": "2026-10-25",
       "publicBuilds": 1,
-      "totalDownloads": 232,
+      "totalDownloads": 233,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2247,7 +2247,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/gtasc-v0.9.0/Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
-          "downloadCount": 232
+          "downloadCount": 233
         }
       ],
       "description": "GTA 리버티 시티 스토리즈를 바탕으로 1998년 리버티 시티의 마피아 전쟁을 그린 팬 제작 토털 컨버전 모드",
@@ -2294,14 +2294,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
-      "downloadCount": 437,
+      "downloadCount": 439,
       "downloadCountOffset": 434,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/mua-v0.9.0",
       "releaseName": "[PSP] 마블 얼티밋 얼라이언스 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-25T03:47:32Z",
       "updated": "2026-10-25",
       "publicBuilds": 1,
-      "totalDownloads": 437,
+      "totalDownloads": 439,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2313,7 +2313,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/mua-v0.9.0/Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_MUA_KO_v0.9.0.zip",
-          "downloadCount": 437
+          "downloadCount": 439
         }
       ],
       "description": "마블의 영웅들로 팀을 짜 우주적 위협에 맞서는 액션 RPG",
@@ -2499,14 +2499,14 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-      "downloadCount": 287,
+      "downloadCount": 288,
       "downloadCountOffset": 286,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/orochi2-v0.9.1",
       "releaseName": "[PSP] 무쌍 오로치 2 스페셜 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-11-23T13:20:59Z",
       "updated": "2026-11-23",
       "publicBuilds": 2,
-      "totalDownloads": 1014,
+      "totalDownloads": 1015,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -2518,7 +2518,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
-          "downloadCount": 287
+          "downloadCount": 288
         },
         {
           "version": "v0.9.0",
@@ -3453,7 +3453,7 @@
       "releasePublishedAt": "2026-10-06T02:04:52Z",
       "updated": "2026-10-06",
       "publicBuilds": 4,
-      "totalDownloads": 1928,
+      "totalDownloads": 1929,
       "releaseHistory": [
         {
           "version": "v0.9.3-beta.1",
@@ -3489,7 +3489,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/hexyz-v0.9.1/Noctil_Patchworks_Offline_v0.9.1-beta.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_v0.9.1-beta.1.zip",
-          "downloadCount": 8
+          "downloadCount": 9
         },
         {
           "version": "v0.9.0-beta.1",

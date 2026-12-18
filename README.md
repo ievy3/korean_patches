@@ -2,6 +2,13 @@
 
 개인적으로 제작한 게임 한국어 번역 패치를 정리하고 배포하는 공개 허브입니다.
 
+- 사이트: <https://ievy3.github.io/korean_patches/>
+- 패처 다운로드: [Releases](https://github.com/ievy3/korean_patches/releases)
+- 패치 요청 · 오류 제보: [Issues](https://github.com/ievy3/korean_patches/issues/new/choose) ([요청 게시판](https://ievy3.github.io/korean_patches/requests/))
+- 응원 · 일반 의견: [방명록](https://ievy3.github.io/korean_patches/guestbook/)
+
+2026-12-18에 사이트, Releases, Issues를 모두 [ievy3/ievy3.github.io](https://github.com/ievy3/ievy3.github.io)에서 이 저장소로 옮겼습니다. 그 저장소는 이제 [ievy3.github.io](https://ievy3.github.io/) 대문만 담고 있으며, 예전 주소(`ievy3.github.io/projects/…` 등)는 새 주소로 넘어옵니다.
+
 ## Public Hub
 
 이 저장소와 [Noctil Patchworks](https://ievy3.github.io/korean_patches/) 사이트를 모든 공개 프로젝트의 단일 진입점으로 사용합니다.
@@ -11,6 +18,7 @@
 - 패치 적용 안내
 - 공개 검수판 및 배포 이력
 - GitHub Releases를 통한 패처 배포 (패처 파일은 이 저장소의 [Releases](https://github.com/ievy3/korean_patches/releases)에 올립니다)
+- 패치 요청 게시판과 방명록
 
 게임별로 별도의 공개 소스 저장소를 운영하는 것을 기본 방식으로 삼지 않습니다. 개발용 도구, 역공학 자료, 원본 파생 데이터, 내부 번역 작업 파일과 중간 산출물은 로컬 개발 작업 공간에서 관리하며 공개 허브에는 필요한 결과와 기록만 선별해 반영합니다.
 
@@ -106,7 +114,7 @@
 
 ## Site Automation
 
-`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면 GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수 갱신을 위해 매일 한 번(한국 시간 03:17)도 실행됩니다.
+`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면(게시·수정·삭제) GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수 갱신을 위해 3시간마다(매 3시간 17분, UTC)도 실행됩니다. 바뀐 내용이 없으면 커밋하지 않습니다.
 
 - `scripts/generate-projects.mjs` — Release 정보와 작업일지를 모아 홈페이지 프로젝트 목록(`assets/data/projects.generated.json`)을 갱신합니다. 누적 다운로드 수는 대문 「인기 패치」에 쓰입니다.
 - `scripts/localize-images.mjs` — 프로젝트 페이지가 외부 사이트에서 불러오는 그림을 내려받아 사이트 안에 저장합니다.
@@ -119,6 +127,9 @@
 - `genre` / `subgenre` — 대분류(RPG·SRPG·어드벤처·테이블)와 세부 장르. 대문의 장르 필터에 쓰입니다.
 - `status: "planned"` — 대문 「작업 예정」 목록에만 표시합니다.
 - `releasePrefix` — 이 접두사로 시작하는 Release 태그(예: `never7-v0.9.0`)를 그 프로젝트의 배포본으로 인식합니다.
+- `releaseRepository` — Release를 읽어 올 저장소. 지금은 모두 `ievy3/korean_patches`입니다.
+
+`assets/data/release-archive.json`에는 Release를 이 저장소로 옮기기 전(2026-12-18)의 게시일과 파일별 다운로드 수가 들어 있습니다. Release를 옮기면 GitHub에서 게시일이 옮긴 날로, 다운로드 수가 0으로 바뀌기 때문에, `generate-projects.mjs`가 이 값으로 게시일을 되돌리고 다운로드 수를 더합니다. 프로젝트 페이지가 GitHub에서 실시간 다운로드 수를 읽을 때도 같은 값(`downloadCountOffset`)을 더합니다. 이 파일은 지우거나 고치지 않습니다.
 
 작업일지 새 소식은 [Atom 피드](https://ievy3.github.io/korean_patches/feed.xml)로 구독할 수 있습니다.
 
@@ -146,13 +157,10 @@ Original game files, ROMs, and ISOs are not distributed through this project.
 
 ## Site navigation and visitor statistics
 
-All HTML pages load the shared `assets/css/site-ui.css` and `assets/js/site-ui.js`. The quick dock provides home, latest published patch, patch archive, a current project's download section (where available), issue reporting, and back-to-top navigation. The latest patch is selected from `assets/data/projects.generated.json` by `releasePublishedAt` (not by worklog date). The homepage also shows the newest released project in a highlighted banner and marks its archive card.
+All HTML pages load the shared `assets/css/site-ui.css` and `assets/js/site-ui.js`. The quick dock provides home, latest published patch, patch archive, a current project's download section (where available), issue reporting, a light/dark theme switch, and back-to-top navigation. The latest patch is the project whose **first** public release is the most recent in `assets/data/projects.generated.json` (later revisions do not move it; they appear under "Latest update" instead). The homepage also shows that project in a highlighted banner and marks its archive card.
 
-GoatCounter integration is **prepared but disabled** until an actual site code is configured. No third-party analytics request is sent while the code is blank.
+Pageviews are counted with [GoatCounter](https://www.goatcounter.com/). The site code is set in `assets/data/analytics.config.json` (`goatcounterSiteCode`), and the script only runs on the hostnames listed in `trackingHostnames` (`ievy3.github.io`). Pageviews from all site pages are tracked; the public today/all-time counters appear only on the homepage and may lag by up to four hours.
 
-1. Register a site at https://www.goatcounter.com/ and set its website to `https://ievy3.github.io/`.
-2. Set `goatcounterSiteCode` in `assets/data/analytics.config.json` to the real allocated code (the `MYCODE` in `https://MYCODE.goatcounter.com`). Never use a guessed code.
-3. Under GoatCounter site settings, enable **Allow adding visitor counts on your website** to allow public homepage counts.
-4. Commit the configuration update. The script runs only on `trackingHostnames`; pageviews from all site pages are tracked, while public today/all-time counters appear only on the homepage. GoatCounter public counters may be cached for up to four hours.
+These numbers are **pageviews**, not unique visitors. Page paths changed from `/…` to `/korean_patches/…` when the site moved, so per-page statistics are split between the old and new paths while the site total carries over. Do not commit API tokens or other secrets into a public GitHub Pages repository.
 
-These numbers are **pageviews**, not unique visitors. Aggregation begins once the real account code is enabled. Do not commit API tokens or other secrets into a public GitHub Pages repository.
+Comments (guestbook and project pages) use HTML Comment Box. Threads are keyed to the old page addresses (`https://ievy3.github.io/` and `https://ievy3.github.io/projects/<slug>/`) on purpose, so comments written before the move still appear.

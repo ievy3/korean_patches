@@ -120,7 +120,8 @@ function selectReleaseAsset(release) {
     && !/(?:^|[-_.])(license|readme|default)(?:[-_.]|$)/i.test(asset.name)
   );
 
-  for (const pattern of [/\.zip$/i, /\.exe$/i, /\.7z$/i]) {
+  // 첨부 zip이 둘 이상이면(패처 묶음 + 수동 적용 묶음) 패처 묶음을 먼저 고릅니다.
+  for (const pattern of [/^Noctil_Patchworks_Offline_.*\.zip$/i, /\.zip$/i, /\.exe$/i, /\.7z$/i]) {
     const asset = assets.find(candidate => pattern.test(candidate.name));
     if (asset) return asset;
   }

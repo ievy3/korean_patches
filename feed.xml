@@ -5,8 +5,24 @@
   <link href="https://ievy3.github.io/korean_patches/feed.xml" rel="self"/>
   <link href="https://ievy3.github.io/korean_patches/"/>
   <id>https://ievy3.github.io/</id>
-  <updated>2026-12-18T00:00:00+09:00</updated>
+  <updated>2026-12-20T00:00:00+09:00</updated>
   <author><name>Noctil</name></author>
+  <entry>
+    <title>[컨셉션 II: 칠성의 인도와 마즐의 악몽] v0.9.1 공개</title>
+    <link href="https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-12-20.html"/>
+    <id>https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-12-20.html</id>
+    <updated>2026-12-20T00:00:00+09:00</updated>
+    <category term="컨셉션 II: 칠성의 인도와 마즐의 악몽"/>
+    <summary>첫 공개판 v0.9.1을 내놓았습니다.</summary>
+  </entry>
+  <entry>
+    <title>[컨셉션 II: 칠성의 인도와 마즐의 악몽] 차분만 담은 묶음으로 바꾸기</title>
+    <link href="https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-12-19.html"/>
+    <id>https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-12-19.html</id>
+    <updated>2026-12-19T00:00:00+09:00</updated>
+    <category term="컨셉션 II: 칠성의 인도와 마즐의 악몽"/>
+    <summary>완성된 파일을 싣지 않고, 차분만 담는 방식으로 배포 묶음을 다시 만들었습니다.</summary>
+  </entry>
   <entry>
     <title>[영원의 아세리아 -이 대지의 끝에서-] v1.0.0 첫 공개</title>
     <link href="https://ievy3.github.io/korean_patches/projects/eien-no-aselia/updates/2026-12-18.html"/>
@@ -200,6 +216,14 @@
     <summary>실기에서 영상이 나오는 방식을 영상 50편에 적용하고, 해금 세이브로 긴 점검을 했습니다.</summary>
   </entry>
   <entry>
+    <title>[컨셉션 II: 칠성의 인도와 마즐의 악몽] 실기 검수와 배포 직전 점검</title>
+    <link href="https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-11-29.html"/>
+    <id>https://ievy3.github.io/korean_patches/projects/conception-2/updates/2026-11-29.html</id>
+    <updated>2026-11-29T00:00:00+09:00</updated>
+    <category term="컨셉션 II: 칠성의 인도와 마즐의 악몽"/>
+    <summary>실기에서 시험 플레이를 마치고, 배포 직전 점검을 통과했습니다.</summary>
+  </entry>
+  <entry>
     <title>[.hack//Link] 필살기 그림과 화면 결함 수정</title>
     <link href="https://ievy3.github.io/korean_patches/projects/hack-link/updates/2026-11-29.html"/>
     <id>https://ievy3.github.io/korean_patches/projects/hack-link/updates/2026-11-29.html</id>
@@ -302,29 +326,5 @@
     <updated>2026-11-28T00:00:00+09:00</updated>
     <category term="싸움대장 5 ~사나이의 법칙~"/>
     <summary>컷신 대사·4지선다 등 남은 글을 번역하고, 글씨가 잘리던 글꼴을 다시 그렸습니다.</summary>
-  </entry>
-  <entry>
-    <title>[라이트 판타지] 2차 검수와 v0.9.1 첫 공개</title>
-    <link href="https://ievy3.github.io/korean_patches/projects/light-fantasy/updates/2026-11-28.html"/>
-    <id>https://ievy3.github.io/korean_patches/projects/light-fantasy/updates/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <category term="라이트 판타지"/>
-    <summary>2차 플레이 검수를 확인하고, 대사를 한 번 더 다듬어 v0.9.1을 프리릴리즈로 공개했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[마크로스 에이스 프론티어] 그림 343장 완료와 첫 화면 확인</title>
-    <link href="https://ievy3.github.io/korean_patches/projects/macross-ace-frontier/updates/2026-11-28.html"/>
-    <id>https://ievy3.github.io/korean_patches/projects/macross-ace-frontier/updates/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <category term="마크로스 에이스 프론티어"/>
-    <summary>한글 그림 343장을 모두 마무리해 넣고 처음으로 화면을 확인했습니다.</summary>
-  </entry>
-  <entry>
-    <title>[학생회의 일존 Lv.2 포터블] 선택지 누락과 진행 정지 수정</title>
-    <link href="https://ievy3.github.io/korean_patches/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-28.html"/>
-    <id>https://ievy3.github.io/korean_patches/projects/seitokai-no-ichizon-lv2-portable/updates/2026-11-28.html</id>
-    <updated>2026-11-28T00:00:00+09:00</updated>
-    <category term="학생회의 일존 Lv.2 포터블"/>
-    <summary>번역에서 빠진 선택지를 찾아 넣고, 선택지가 뜨지 않고 멈추던 문제를 고쳤습니다.</summary>
   </entry>
 </feed>

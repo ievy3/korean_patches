@@ -33,10 +33,10 @@ const fallbackProjects = [
     "updated": ""
   },
   {
-    "title": "컨셉션 II: 일곱 별의 인도와 마수의 미궁",
+    "title": "컨셉션 II: 칠성의 인도와 마즐의 악몽",
     "href": "/korean_patches/projects/conception-2/",
-    "image": "/korean_patches/assets/images/conception-2/official-cover.webp",
-    "imageAlt": "コンセプションII 七星の導きとマズルの悪夢 일본판 PS Vita 패키지",
+    "image": "/korean_patches/assets/images/conception-2/2026-12-20-title-ko.webp",
+    "imageAlt": "컨셉션 II 한글 타이틀 화면",
     "imageFit": "cover",
     "platform": "PS Vita",
     "genre": "RPG",
@@ -44,10 +44,10 @@ const fallbackProjects = [
     "type": "한국어 패치",
     "status": "public",
     "statusLabel": "베타 공개",
-    "stage": 5,
+    "stage": 6,
     "version": "v0.9.1",
     "updated": "2026-12-20",
-    "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/ConceptionII_Korean_v0.9.1_xdelta.zip",
+    "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
     "releasePublishedAt": "2026-12-19T19:18:43Z",
     "totalDownloads": 0,
@@ -60,17 +60,19 @@ const fallbackProjects = [
       "conception 2",
       "コンセプションII",
       "七星の導き",
+      "칠성의 인도와 마즐의 악몽",
       "스파이크 춘소프트",
       "ps vita",
       "vita"
     ],
     "verification": [
-      "Vita3K"
+      "Vita3K",
+      "PS Vita"
     ],
     "latestWorklog": {
-      "date": "2026-11-17",
-      "title": "영어 표기 정리",
-      "href": "/korean_patches/projects/conception-2/updates/2026-11-17.html"
+      "date": "2026-12-20",
+      "title": "v0.9.1 공개",
+      "href": "/korean_patches/projects/conception-2/updates/2026-12-20.html"
     }
   },
   {

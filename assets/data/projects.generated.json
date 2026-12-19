@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:24:44.639Z",
+  "generatedAt": "2026-12-19T20:00:04.703Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -45,13 +45,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
-      "downloadCount": 0,
+      "downloadCount": 1,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
       "releaseName": "[PS Vita] 컨셉션 II 칠성의 인도와 마즐의 악몽 (コンセプションII 七星の導きとマズルの悪夢) 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-12-19T19:18:43Z",
       "updated": "2026-12-20",
       "publicBuilds": 1,
-      "totalDownloads": 0,
+      "totalDownloads": 1,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -63,7 +63,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
-          "downloadCount": 0
+          "downloadCount": 1
         }
       ],
       "description": "던전 탐색 RPG와 연애 시뮬레이션이 섞인 PS Vita용 스파이크 춘소프트 작품",
@@ -390,14 +390,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
       "downloadAsset": "SansaraNaga1x2_KrPatcher_v1.0.0.zip",
-      "downloadCount": 244,
+      "downloadCount": 245,
       "downloadCountOffset": 240,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/sansara-v1.0.0",
       "releaseName": "[GBA] 산사라 나가 1×2 (サンサーラナーガ 1×2) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-07T17:29:36Z",
       "updated": "2026-12-08",
       "publicBuilds": 1,
-      "totalDownloads": 244,
+      "totalDownloads": 245,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -409,7 +409,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
           "downloadAsset": "SansaraNaga1x2_KrPatcher_v1.0.0.zip",
-          "downloadCount": 244
+          "downloadCount": 245
         }
       ],
       "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
@@ -1554,14 +1554,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-      "downloadCount": 427,
+      "downloadCount": 428,
       "downloadCountOffset": 424,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/judie-v1.0.0",
       "releaseName": "[PSP] 유디의 아틀리에 ～그람나트의 연금술사～ 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-15T12:11:37Z",
       "updated": "2026-11-15",
       "publicBuilds": 1,
-      "totalDownloads": 427,
+      "totalDownloads": 428,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -1573,7 +1573,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-          "downloadCount": 427
+          "downloadCount": 428
         }
       ],
       "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",

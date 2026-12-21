@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:47:03.916Z",
+  "generatedAt": "2026-12-21T08:49:38.624Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -516,14 +516,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-      "downloadCount": 308,
+      "downloadCount": 309,
       "downloadCountOffset": 304,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/cardmaster-v1.0.0",
       "releaseName": "[SFC] 카드마스터 림사리아의 봉인 (Arcana) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-02T14:24:16Z",
       "updated": "2026-12-02",
       "publicBuilds": 1,
-      "totalDownloads": 308,
+      "totalDownloads": 309,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -535,7 +535,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/cardmaster-v1.0.0/Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Card_Master_v1.0.0.zip",
-          "downloadCount": 308
+          "downloadCount": 309
         }
       ],
       "description": "카드로 정령을 부르는 HAL 연구소의 1인칭 던전 RPG",

@@ -17,9 +17,9 @@ on:
   # 릴리스는 이 저장소(ievy3/korean_patches)에 올립니다. 릴리스가 바뀌면 바로 다시 만듭니다.
   release:
     types: [published, edited, deleted]
-  # 다운로드 수는 3시간마다 다시 읽습니다. 바로 반영하려면 Actions에서 수동 실행하세요.
+  # 한국 시각 매일 오전 9시 11분과 오후 9시 11분에 다운로드 수를 갱신합니다.
   schedule:
-    - cron: "11 0,3,6,9,12,15,18,21 * * *"
+    - cron: "11 0,12 * * *"
   workflow_dispatch:
 
 permissions:

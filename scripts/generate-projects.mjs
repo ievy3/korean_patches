@@ -275,7 +275,7 @@ const listingStamp = project => {
 };
 generated.sort((a, b) => listingStamp(b).localeCompare(listingStamp(a)) || a.title.localeCompare(b.title, "ko"));
 
-// 내용이 그대로면 파일을 다시 쓰지 않습니다. generatedAt만 바뀌어 3시간마다 빈 커밋이 생기는 것을 막습니다.
+// 내용이 그대로면 파일을 다시 쓰지 않습니다. generatedAt만 바뀌어 빈 커밋이 생기는 것을 막습니다.
 let previous = null;
 try {
   previous = JSON.parse(await readFile(outputPath, "utf8"));

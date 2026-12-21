@@ -114,7 +114,7 @@
 
 ## Site Automation
 
-`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면(게시·수정·삭제) GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수는 한국 시각 00시 11분부터 3시간 간격으로 갱신을 예약합니다. 바뀐 내용이 없으면 커밋하지 않습니다.
+`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면(게시·수정·삭제) GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수 갱신은 한국 시각으로 매일 오전 9시 11분과 오후 9시 11분에 예약되어 있습니다. 바뀐 내용이 없으면 커밋하지 않습니다.
 
 자동 커밋 후에는 `main`의 최신 커밋과 Pages 빌드를 비교하고 필요한 경우 빌드를 요청합니다. 갱신이 지연되면 Actions에서 **Update homepage project index → Run workflow**를 실행하고 Pages 배포 결과를 확인하세요.
 

@@ -114,7 +114,9 @@
 
 ## Site Automation
 
-`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면(게시·수정·삭제) GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수 갱신을 위해 3시간마다(매 3시간 17분, UTC)도 실행됩니다. 바뀐 내용이 없으면 커밋하지 않습니다.
+`main` 브랜치에 페이지가 추가·수정되거나 Release가 올라오면(게시·수정·삭제) GitHub Actions(`update-project-index.yml`)가 다음 작업을 자동으로 수행합니다. 다운로드 수는 한국 시각 00시 11분부터 3시간 간격으로 갱신을 예약합니다. 바뀐 내용이 없으면 커밋하지 않습니다.
+
+자동 커밋 후에는 `main`의 최신 커밋과 Pages 빌드를 비교하고 필요한 경우 빌드를 요청합니다. 갱신이 지연되면 Actions에서 **Update homepage project index → Run workflow**를 실행하고 Pages 배포 결과를 확인하세요.
 
 - `scripts/generate-projects.mjs` — Release 정보와 작업일지를 모아 홈페이지 프로젝트 목록(`assets/data/projects.generated.json`)을 갱신합니다. 누적 다운로드 수는 대문 「인기 패치」에 쓰입니다.
 - `scripts/localize-images.mjs` — 프로젝트 페이지가 외부 사이트에서 불러오는 그림을 내려받아 사이트 안에 저장합니다.

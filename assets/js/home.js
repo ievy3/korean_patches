@@ -50,7 +50,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
     "releasePublishedAt": "2026-12-19T19:18:43Z",
-    "totalDownloads": 117,
+    "totalDownloads": 124,
     "description": "던전 탐색 RPG와 연애 시뮬레이션이 섞인 PS Vita용 스파이크 춘소프트 작품",
     "keywords": [
       "컨셉션 2",
@@ -93,7 +93,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
     "releasePublishedAt": "2026-12-17T16:37:54Z",
-    "totalDownloads": 114,
+    "totalDownloads": 118,
     "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
     "keywords": [
       "영원의 아세리아",
@@ -134,7 +134,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/souleater-v1.0.0",
     "releasePublishedAt": "2026-12-16T16:32:23Z",
-    "totalDownloads": 89,
+    "totalDownloads": 94,
     "description": "「소울 이터」 원작의 2.5D 대전 격투",
     "keywords": [
       "소울 이터",
@@ -173,7 +173,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrossace-v1.0.0",
     "releasePublishedAt": "2026-12-16T02:29:35Z",
-    "totalDownloads": 96,
+    "totalDownloads": 102,
     "description": "「마크로스」 시리즈의 3D 비행 슈팅",
     "keywords": [
       "마크로스 에이스 프론티어",
@@ -252,7 +252,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/sansara-v1.0.0",
     "releasePublishedAt": "2026-12-07T17:29:36Z",
-    "totalDownloads": 253,
+    "totalDownloads": 256,
     "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
     "keywords": [
       "산사라 나가",
@@ -290,7 +290,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/lightfantasy2-v1.0.0",
     "releasePublishedAt": "2026-12-07T16:53:05Z",
-    "totalDownloads": 411,
+    "totalDownloads": 412,
     "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지 2",
@@ -370,7 +370,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/ichizon-v1.0.0/Noctil_Patchworks_Offline_Seitokai_no_Ichizon_Lv2_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/ichizon-v1.0.0",
     "releasePublishedAt": "2026-12-01T13:07:06Z",
-    "totalDownloads": 202,
+    "totalDownloads": 203,
     "description": "학생회 임원들의 회의 수다를 그린 코미디 어드벤처",
     "keywords": [
       "학생회의 일존",
@@ -410,7 +410,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/bakemono-v1.0.0/Noctil_Patchworks_Offline_Bakemonogatari_Portable_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/bakemono-v1.0.0",
     "releasePublishedAt": "2026-12-01T05:28:12Z",
-    "totalDownloads": 272,
+    "totalDownloads": 274,
     "description": "니시오 이신의 소설 『바케모노가타리』를 바탕으로 한 PSP 어드벤처 게임",
     "keywords": [
       "바케모노가타리",
@@ -676,7 +676,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 358,
+    "totalDownloads": 359,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
@@ -839,7 +839,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/dragondrive-v0.9.0/DragonDriveWorldDBreak_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/dragondrive-v0.9.0",
     "releasePublishedAt": "2026-11-19T16:22:38Z",
-    "totalDownloads": 451,
+    "totalDownloads": 452,
     "description": "애니메이션 「드래곤 드라이브」를 바탕으로 한 GBA용 배틀 RPG",
     "keywords": [
       "드래곤 드라이브",
@@ -880,7 +880,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/fzero-v1.0.0",
     "releasePublishedAt": "2026-11-18T07:55:36Z",
-    "totalDownloads": 497,
+    "totalDownloads": 499,
     "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
     "keywords": [
       "f-zero",
@@ -1005,7 +1005,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/judie-v1.0.0",
     "releasePublishedAt": "2026-11-15T12:11:37Z",
-    "totalDownloads": 430,
+    "totalDownloads": 431,
     "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "유디의 아틀리에",
@@ -1127,7 +1127,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/macrosstf-v0.9.1/Noctil_Patchworks_Offline_Macross_Triangle_Frontier_KOR_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrosstf-v0.9.1",
     "releasePublishedAt": "2026-11-16T13:12:42Z",
-    "totalDownloads": 689,
+    "totalDownloads": 690,
     "description": "TV 애니메이션 『마크로스 F』를 바탕으로 한 PSP 메카 액션 게임",
     "keywords": [
       "마크로스",
@@ -1169,7 +1169,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/conception-v0.9.0/Noctil_Patchworks_Offline_Conception_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception-v0.9.0",
     "releasePublishedAt": "2026-11-07T13:14:29Z",
-    "totalDownloads": 471,
+    "totalDownloads": 472,
     "description": "「별의 자식」을 낳을 수 있는 소녀들과 던전을 탐험하는 PSP 롤플레잉 게임",
     "keywords": [
       "컨셉션",
@@ -1412,7 +1412,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/gtasc-v0.9.0/Noctil_Patchworks_Offline_GTA-SC_ko_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/gtasc-v0.9.0",
     "releasePublishedAt": "2026-10-25T09:49:09Z",
-    "totalDownloads": 234,
+    "totalDownloads": 235,
     "description": "GTA 리버티 시티 스토리즈를 바탕으로 1998년 리버티 시티의 마피아 전쟁을 그린 팬 제작 토털 컨버전 모드",
     "keywords": [
       "gta",
@@ -1810,7 +1810,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/oreimo2-v1.0.0/OreImoDisc2KrPatcher.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/oreimo2-v1.0.0",
     "releasePublishedAt": "2026-10-09T01:10:57Z",
-    "totalDownloads": 773,
+    "totalDownloads": 774,
     "description": "전작의 이야기를 이어가는 PSP용 연애 어드벤처 게임",
     "keywords": [
       "내 여동생이 이렇게 귀여울 리가 없어",

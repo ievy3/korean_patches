@@ -50,7 +50,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
     "releasePublishedAt": "2026-12-19T19:18:43Z",
-    "totalDownloads": 130,
+    "totalDownloads": 133,
     "description": "던전 탐색 RPG와 연애 시뮬레이션이 섞인 PS Vita용 스파이크 춘소프트 작품",
     "keywords": [
       "컨셉션 2",
@@ -93,7 +93,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
     "releasePublishedAt": "2026-12-17T16:37:54Z",
-    "totalDownloads": 136,
+    "totalDownloads": 139,
     "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
     "keywords": [
       "영원의 아세리아",
@@ -134,7 +134,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/souleater-v1.0.0",
     "releasePublishedAt": "2026-12-16T16:32:23Z",
-    "totalDownloads": 101,
+    "totalDownloads": 102,
     "description": "「소울 이터」 원작의 2.5D 대전 격투",
     "keywords": [
       "소울 이터",
@@ -173,7 +173,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrossace-v1.0.0",
     "releasePublishedAt": "2026-12-16T02:29:35Z",
-    "totalDownloads": 113,
+    "totalDownloads": 114,
     "description": "「마크로스」 시리즈의 3D 비행 슈팅",
     "keywords": [
       "마크로스 에이스 프론티어",
@@ -252,7 +252,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/sansara-v1.0.0/SansaraNaga1x2_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/sansara-v1.0.0",
     "releasePublishedAt": "2026-12-07T17:29:36Z",
-    "totalDownloads": 257,
+    "totalDownloads": 258,
     "description": "용을 기르며 함께 싸우는 「산사라 나가」 1·2편 합본 RPG",
     "keywords": [
       "산사라 나가",
@@ -290,7 +290,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/lightfantasy2-v1.0.0",
     "releasePublishedAt": "2026-12-07T16:53:05Z",
-    "totalDownloads": 412,
+    "totalDownloads": 413,
     "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지 2",
@@ -447,7 +447,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/gurulogic-v1.0.0/GuruLogicChamp_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/gurulogic-v1.0.0",
     "releasePublishedAt": "2026-12-01T00:48:32Z",
-    "totalDownloads": 257,
+    "totalDownloads": 258,
     "description": "오리 대포로 색 블록을 쏘아 그림을 맞추는 컴파일의 퍼즐 게임",
     "keywords": [
       "구루 로직 챔프",
@@ -486,7 +486,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/samuraievo-v1.0.0",
     "releasePublishedAt": "2026-11-29T05:27:52Z",
-    "totalDownloads": 306,
+    "totalDownloads": 307,
     "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
     "keywords": [
       "사무라이 에볼루션",
@@ -839,7 +839,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/dragondrive-v0.9.0/DragonDriveWorldDBreak_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/dragondrive-v0.9.0",
     "releasePublishedAt": "2026-11-19T16:22:38Z",
-    "totalDownloads": 452,
+    "totalDownloads": 453,
     "description": "애니메이션 「드래곤 드라이브」를 바탕으로 한 GBA용 배틀 RPG",
     "keywords": [
       "드래곤 드라이브",
@@ -880,7 +880,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/fzero-v1.0.0",
     "releasePublishedAt": "2026-11-18T07:55:36Z",
-    "totalDownloads": 500,
+    "totalDownloads": 502,
     "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
     "keywords": [
       "f-zero",
@@ -962,7 +962,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/viorate-v1.0.1",
     "releasePublishedAt": "2026-11-16T15:25:03Z",
-    "totalDownloads": 614,
+    "totalDownloads": 615,
     "description": "연금술사 비오라트가 채집·조합·전투로 모험하는 PSP용 아틀리에 시리즈 RPG",
     "keywords": [
       "비오라트의 아틀리에",
@@ -1047,7 +1047,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/jetters-v1.0.0/BombermanJetters_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/jetters-v1.0.0",
     "releasePublishedAt": "2026-11-14T09:51:24Z",
-    "totalDownloads": 381,
+    "totalDownloads": 383,
     "description": "폭탄을 놓아 길을 열고 적과 겨루는 GBA용 봄버맨 액션",
     "keywords": [
       "봄버맨",
@@ -2114,7 +2114,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/hexyz-v0.9.3/Noctil_Patchworks_Offline_v0.9.3-beta.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/hexyz-v0.9.3",
     "releasePublishedAt": "2026-10-06T02:04:52Z",
-    "totalDownloads": 1946,
+    "totalDownloads": 1947,
     "description": "두 주인공의 시점으로 세계의 창조와 파괴를 그리는 던전 탐험형 JRPG",
     "keywords": [
       "엑시즈 포스",

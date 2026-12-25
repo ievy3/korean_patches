@@ -50,7 +50,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
     "releasePublishedAt": "2026-12-19T19:18:43Z",
-    "totalDownloads": 142,
+    "totalDownloads": 144,
     "description": "던전 탐색 RPG와 연애 시뮬레이션이 섞인 PS Vita용 스파이크 춘소프트 작품",
     "keywords": [
       "컨셉션 2",
@@ -93,7 +93,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
     "releasePublishedAt": "2026-12-17T16:37:54Z",
-    "totalDownloads": 146,
+    "totalDownloads": 149,
     "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
     "keywords": [
       "영원의 아세리아",
@@ -134,7 +134,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/souleater-v1.0.0",
     "releasePublishedAt": "2026-12-16T16:32:23Z",
-    "totalDownloads": 106,
+    "totalDownloads": 108,
     "description": "「소울 이터」 원작의 2.5D 대전 격투",
     "keywords": [
       "소울 이터",
@@ -173,7 +173,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrossace-v1.0.0",
     "releasePublishedAt": "2026-12-16T02:29:35Z",
-    "totalDownloads": 123,
+    "totalDownloads": 125,
     "description": "「마크로스」 시리즈의 3D 비행 슈팅",
     "keywords": [
       "마크로스 에이스 프론티어",
@@ -486,7 +486,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/samuraievo-v1.0.0/SamuraiEvolutionOukokuGeist_KrPatcher_v1.0.2.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/samuraievo-v1.0.0",
     "releasePublishedAt": "2026-11-29T05:27:52Z",
-    "totalDownloads": 308,
+    "totalDownloads": 309,
     "description": "「엑스」를 무기 삼아 앵국을 모험하는 에닉스의 GBA RPG",
     "keywords": [
       "사무라이 에볼루션",
@@ -676,7 +676,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy-v0.9.1/Noctil_Patchworks_Offline_Light_Fantasy_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/lightfantasy-v0.9.1",
     "releasePublishedAt": "2026-11-28T09:37:41Z",
-    "totalDownloads": 363,
+    "totalDownloads": 364,
     "description": "빛의 탑과 어둠의 탑을 오가는 톤킨하우스의 판타지 RPG",
     "keywords": [
       "라이트 판타지",
@@ -839,7 +839,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/dragondrive-v0.9.0/DragonDriveWorldDBreak_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/dragondrive-v0.9.0",
     "releasePublishedAt": "2026-11-19T16:22:38Z",
-    "totalDownloads": 454,
+    "totalDownloads": 456,
     "description": "애니메이션 「드래곤 드라이브」를 바탕으로 한 GBA용 배틀 RPG",
     "keywords": [
       "드래곤 드라이브",
@@ -880,7 +880,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/fzero-v1.0.0",
     "releasePublishedAt": "2026-11-18T07:55:36Z",
-    "totalDownloads": 502,
+    "totalDownloads": 503,
     "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
     "keywords": [
       "f-zero",
@@ -1047,7 +1047,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/jetters-v1.0.0/BombermanJetters_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/jetters-v1.0.0",
     "releasePublishedAt": "2026-11-14T09:51:24Z",
-    "totalDownloads": 383,
+    "totalDownloads": 384,
     "description": "폭탄을 놓아 길을 열고 적과 겨루는 GBA용 봄버맨 액션",
     "keywords": [
       "봄버맨",
@@ -1088,7 +1088,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/tomato-v1.0.0/TomatoAdventure_KrPatcher_v1.0.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/tomato-v1.0.0",
     "releasePublishedAt": "2026-11-10T12:10:58Z",
-    "totalDownloads": 314,
+    "totalDownloads": 315,
     "description": "토마토 왕국을 노리는 악당에 맞서는 GBA용 RPG",
     "keywords": [
       "토마토 어드벤처",
@@ -1249,7 +1249,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/houshin-v0.9.0/MagicalHoushin_KrPatcher_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/houshin-v0.9.0",
     "releasePublishedAt": "2026-11-01T15:26:38Z",
-    "totalDownloads": 572,
+    "totalDownloads": 574,
     "description": "『봉신연의』를 바탕으로 한 코에이의 GBA 롤플레잉 게임",
     "keywords": [
       "매지컬 봉신",
@@ -1288,7 +1288,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/shiningark-v0.9.0",
     "releasePublishedAt": "2026-11-01T05:39:03Z",
-    "totalDownloads": 844,
+    "totalDownloads": 845,
     "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
     "keywords": [
       "샤이닝 아크",
@@ -1327,7 +1327,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/shiningblade-v0.9.2",
     "releasePublishedAt": "2026-12-08T12:30:23Z",
-    "totalDownloads": 1099,
+    "totalDownloads": 1100,
     "description": "세가 『샤이닝』 시리즈의 PSP 시뮬레이션 RPG",
     "keywords": [
       "샤이닝 블레이드",
@@ -1575,7 +1575,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/orochi2-v0.9.1/Noctil_Patchworks_Offline_Orochi2_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/orochi2-v0.9.1",
     "releasePublishedAt": "2026-11-23T13:20:59Z",
-    "totalDownloads": 1024,
+    "totalDownloads": 1025,
     "description": "삼국지·전국 무장과 신화 속 영웅이 함께 싸우는 코에이 테크모의 PSP 무쌍 액션",
     "keywords": [
       "무쌍 오로치",
@@ -1615,7 +1615,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/som-v0.9.1/Noctil_Patchworks_Offline_SoM_v0.9.1.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/som-v0.9.1",
     "releasePublishedAt": "2026-10-14T11:50:48Z",
-    "totalDownloads": 813,
+    "totalDownloads": 816,
     "description": "살해당한 주인공이 시간을 거슬러 자신의 죽음을 막으려 하는 시간 여행 어드벤처",
     "keywords": [
       "섀도우 오브 메모리즈",
@@ -2005,7 +2005,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/soltrigger-v0.9.3/Noctil_Patchworks_Offline_SolTrigger_v0.9.3.zip",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/soltrigger-v0.9.3",
     "releasePublishedAt": "2026-10-01T13:51:21Z",
-    "totalDownloads": 1387,
+    "totalDownloads": 1390,
     "description": "에너지 ‘솔’을 둘러싼 지배와 저항의 이야기를 그린 스토리 중심 JRPG",
     "keywords": [
       "솔 트리거",
@@ -2079,7 +2079,7 @@ const fallbackProjects = [
     "download": "https://github.com/ievy3/korean_patches/releases/download/gungnir-v0.9.0/Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
     "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/gungnir-v0.9.0",
     "releasePublishedAt": "2026-09-22T20:02:45Z",
-    "totalDownloads": 1284,
+    "totalDownloads": 1286,
     "description": "신화의 창 ‘궁그닐’을 손에 넣은 소년과 반란군의 전쟁을 그린 전술 RPG",
     "keywords": [
       "궁그닐",

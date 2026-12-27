@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:38:27.581Z",
+  "generatedAt": "2026-12-27T05:34:34.210Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -111,14 +111,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-      "downloadCount": 154,
+      "downloadCount": 156,
       "downloadCountOffset": 8,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
       "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-17T16:37:54Z",
       "updated": "2026-12-18",
       "publicBuilds": 1,
-      "totalDownloads": 154,
+      "totalDownloads": 156,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -130,7 +130,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-          "downloadCount": 154
+          "downloadCount": 156
         }
       ],
       "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
@@ -176,14 +176,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
-      "downloadCount": 111,
+      "downloadCount": 113,
       "downloadCountOffset": 7,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/souleater-v1.0.0",
       "releaseName": "[PSP] 소울 이터: 배틀 레조넌스 (ソウルイーター バトルレゾナンス) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-16T16:32:23Z",
       "updated": "2026-12-17",
       "publicBuilds": 1,
-      "totalDownloads": 111,
+      "totalDownloads": 113,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -195,7 +195,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
-          "downloadCount": 111
+          "downloadCount": 113
         }
       ],
       "description": "「소울 이터」 원작의 2.5D 대전 격투",
@@ -239,14 +239,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
-      "downloadCount": 130,
+      "downloadCount": 131,
       "downloadCountOffset": 5,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrossace-v1.0.0",
       "releaseName": "[PSP] 마크로스 에이스 프론티어 (マクロスエースフロンティア) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-16T02:29:35Z",
       "updated": "2026-12-16",
       "publicBuilds": 1,
-      "totalDownloads": 130,
+      "totalDownloads": 131,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -258,7 +258,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
-          "downloadCount": 130
+          "downloadCount": 131
         }
       ],
       "description": "「마크로스」 시리즈의 3D 비행 슈팅",
@@ -1157,14 +1157,14 @@
       "version": "v1.0.3",
       "download": "https://github.com/ievy3/korean_patches/releases/download/mirai-v1.0.3/Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip",
-      "downloadCount": 361,
+      "downloadCount": 362,
       "downloadCountOffset": 351,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/mirai-v1.0.3",
       "releaseName": "[PSP] 미래일기 13번째 일기 소유자 RE:WRITE (未来日記 13人目の日記所有者 RE：WRITE) 한글 패치 v1.0.3",
       "releasePublishedAt": "2026-11-22T16:27:24Z",
       "updated": "2026-11-23",
       "publicBuilds": 1,
-      "totalDownloads": 361,
+      "totalDownloads": 362,
       "releaseHistory": [
         {
           "version": "v1.0.3",
@@ -1176,7 +1176,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/mirai-v1.0.3/Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_MiraiNikki_REWRITE_KO_v1.0.3.zip",
-          "downloadCount": 361
+          "downloadCount": 362
         }
       ],
       "description": "애니메이션 「미래일기」를 바탕으로 한 PSP용 어드벤처",
@@ -1345,14 +1345,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
       "downloadAsset": "FZeroClimax_KrPatcher_v1.0.0.zip",
-      "downloadCount": 507,
+      "downloadCount": 508,
       "downloadCountOffset": 493,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/fzero-v1.0.0",
       "releaseName": "[gba] F-ZERO 클라이맥스 (F-ZERO クライマックス) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-18T07:55:36Z",
       "updated": "2026-11-18",
       "publicBuilds": 1,
-      "totalDownloads": 507,
+      "totalDownloads": 508,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -1364,7 +1364,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/fzero-v1.0.0/FZeroClimax_KrPatcher_v1.0.0.zip",
           "downloadAsset": "FZeroClimax_KrPatcher_v1.0.0.zip",
-          "downloadCount": 507
+          "downloadCount": 508
         }
       ],
       "description": "애니메이션 「F-ZERO 팔콘 전설」 이야기를 레이스로 따라가는 GBA용 SF 레이싱",
@@ -1475,14 +1475,14 @@
       "version": "v1.0.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-      "downloadCount": 384,
+      "downloadCount": 386,
       "downloadCountOffset": 372,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/viorate-v1.0.1",
       "releaseName": "[PSP] 비오라트의 아틀리에 ～그람나트의 연금술사 2～ 한글 패치 v1.0.1",
       "releasePublishedAt": "2026-11-16T15:25:03Z",
       "updated": "2026-11-17",
       "publicBuilds": 2,
-      "totalDownloads": 615,
+      "totalDownloads": 617,
       "releaseHistory": [
         {
           "version": "v1.0.1",
@@ -1494,7 +1494,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/viorate-v1.0.1/Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Atelier_Viorate_v1.0.1.zip",
-          "downloadCount": 384
+          "downloadCount": 386
         },
         {
           "version": "v1.0.0",
@@ -1554,14 +1554,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-      "downloadCount": 431,
+      "downloadCount": 433,
       "downloadCountOffset": 424,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/judie-v1.0.0",
       "releaseName": "[PSP] 유디의 아틀리에 ～그람나트의 연금술사～ 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-11-15T12:11:37Z",
       "updated": "2026-11-15",
       "publicBuilds": 1,
-      "totalDownloads": 431,
+      "totalDownloads": 433,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -1573,7 +1573,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/judie-v1.0.0/Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_JudieAtelier_KO_v1.0.0.zip",
-          "downloadCount": 431
+          "downloadCount": 433
         }
       ],
       "description": "연금술사 유디트의 채집·조합·전투 모험을 그린 PSP용 아틀리에 시리즈 RPG",
@@ -1978,14 +1978,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/houshin-v0.9.0/MagicalHoushin_KrPatcher_v0.9.0.zip",
       "downloadAsset": "MagicalHoushin_KrPatcher_v0.9.0.zip",
-      "downloadCount": 576,
+      "downloadCount": 577,
       "downloadCountOffset": 566,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/houshin-v0.9.0",
       "releaseName": "[GBA] 매지컬 봉신 한글 패치 v0.9.0 ",
       "releasePublishedAt": "2026-11-01T15:26:38Z",
       "updated": "2026-11-02",
       "publicBuilds": 1,
-      "totalDownloads": 576,
+      "totalDownloads": 577,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -1997,7 +1997,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/houshin-v0.9.0/MagicalHoushin_KrPatcher_v0.9.0.zip",
           "downloadAsset": "MagicalHoushin_KrPatcher_v0.9.0.zip",
-          "downloadCount": 576
+          "downloadCount": 577
         }
       ],
       "description": "『봉신연의』를 바탕으로 한 코에이의 GBA 롤플레잉 게임",
@@ -2041,14 +2041,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-      "downloadCount": 846,
+      "downloadCount": 848,
       "downloadCountOffset": 834,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/shiningark-v0.9.0",
       "releaseName": "[PSP] 샤이닝 아크 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-11-01T05:39:03Z",
       "updated": "2026-11-01",
       "publicBuilds": 1,
-      "totalDownloads": 846,
+      "totalDownloads": 848,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2060,7 +2060,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/shiningark-v0.9.0/Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningArk_v0.9.0.zip",
-          "downloadCount": 846
+          "downloadCount": 848
         }
       ],
       "description": "세가 『샤이닝』 시리즈의 PSP 롤플레잉 게임",
@@ -2104,14 +2104,14 @@
       "version": "v0.9.2",
       "download": "https://github.com/ievy3/korean_patches/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-      "downloadCount": 469,
+      "downloadCount": 471,
       "downloadCountOffset": 447,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/shiningblade-v0.9.2",
       "releaseName": "[PSP] 샤이닝 블레이드 한글 패치 v0.9.2",
       "releasePublishedAt": "2026-12-08T12:30:23Z",
       "updated": "2026-12-08",
       "publicBuilds": 2,
-      "totalDownloads": 1105,
+      "totalDownloads": 1107,
       "releaseHistory": [
         {
           "version": "v0.9.2",
@@ -2123,7 +2123,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/shiningblade-v0.9.2/Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ShiningBlade_v0.9.2.zip",
-          "downloadCount": 469
+          "downloadCount": 471
         },
         {
           "version": "v0.9.0",
@@ -2380,14 +2380,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/spk-v0.9.0/Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip",
-      "downloadCount": 366,
+      "downloadCount": 367,
       "downloadCountOffset": 360,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/spk-v0.9.0",
       "releaseName": "[PSP] 사쿠라장의 애완 그녀 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-18T15:08:35Z",
       "updated": "2026-10-19",
       "publicBuilds": 1,
-      "totalDownloads": 366,
+      "totalDownloads": 367,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2399,7 +2399,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/spk-v0.9.0/Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Sakurasou_v0.9.0.zip",
-          "downloadCount": 366
+          "downloadCount": 367
         }
       ],
       "description": "가모시다 하지메의 라이트 노벨이 원작인 PSP 학원 러브코미디 어드벤처",
@@ -3322,14 +3322,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/SN5-v0.9.0/Noctil_Patchworks_Offline_SN5_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_SN5_v0.9.0.zip",
-      "downloadCount": 771,
+      "downloadCount": 772,
       "downloadCountOffset": 764,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/SN5-v0.9.0",
       "releaseName": "[PSP] 서몬나이트 5 (Summon Night 5) 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-01T15:02:39Z",
       "updated": "2026-10-02",
       "publicBuilds": 2,
-      "totalDownloads": 1347,
+      "totalDownloads": 1348,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -3341,7 +3341,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/SN5-v0.9.0/Noctil_Patchworks_Offline_SN5_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_SN5_v0.9.0.zip",
-          "downloadCount": 771
+          "downloadCount": 772
         },
         {
           "version": "v0.7.0",
@@ -3396,14 +3396,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/gungnir-v0.9.0/Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
       "downloadAsset": "Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
-      "downloadCount": 558,
+      "downloadCount": 559,
       "downloadCountOffset": 547,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/gungnir-v0.9.0",
       "releaseName": "[PSP] Gungnir 한글 패치 v0.9.0 — 공개 검수판 (260922)",
       "releasePublishedAt": "2026-09-22T20:02:45Z",
       "updated": "2026-09-23",
       "publicBuilds": 2,
-      "totalDownloads": 1287,
+      "totalDownloads": 1288,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -3415,7 +3415,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/gungnir-v0.9.0/Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
           "downloadAsset": "Noctil_Patchworks_Gungnir_Offline_v0.9.0.exe",
-          "downloadCount": 558
+          "downloadCount": 559
         },
         {
           "version": "v0.8.0",
@@ -3467,14 +3467,14 @@
       "version": "v0.9.3-beta.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/hexyz-v0.9.3/Noctil_Patchworks_Offline_v0.9.3-beta.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_v0.9.3-beta.1.zip",
-      "downloadCount": 545,
+      "downloadCount": 546,
       "downloadCountOffset": 530,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/hexyz-v0.9.3",
       "releaseName": "[PSP] Hexyz Force 한글 패치 v0.9.3 — 공개 검수판 (261006)",
       "releasePublishedAt": "2026-10-06T02:04:52Z",
       "updated": "2026-10-06",
       "publicBuilds": 4,
-      "totalDownloads": 1949,
+      "totalDownloads": 1950,
       "releaseHistory": [
         {
           "version": "v0.9.3-beta.1",
@@ -3486,7 +3486,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/hexyz-v0.9.3/Noctil_Patchworks_Offline_v0.9.3-beta.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_v0.9.3-beta.1.zip",
-          "downloadCount": 545
+          "downloadCount": 546
         },
         {
           "version": "v0.9.2-beta.1",

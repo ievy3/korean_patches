@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:26:41.013Z",
+  "generatedAt": "2026-12-31T06:07:21.339Z",
   "projects": [
     {
       "title": "일상 (우주인)",
@@ -45,13 +45,13 @@
       "version": "v0.9.1",
       "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
-      "downloadCount": 158,
+      "downloadCount": 159,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/conception2-v0.9.1",
       "releaseName": "[PS Vita] 컨셉션 II 칠성의 인도와 마즐의 악몽 (コンセプションII 七星の導きとマズルの悪夢) 한글 패치 v0.9.1",
       "releasePublishedAt": "2026-12-19T19:18:43Z",
       "updated": "2026-12-20",
       "publicBuilds": 1,
-      "totalDownloads": 158,
+      "totalDownloads": 159,
       "releaseHistory": [
         {
           "version": "v0.9.1",
@@ -63,7 +63,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/conception2-v0.9.1/Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_ConceptionII_v0.9.1.zip",
-          "downloadCount": 158
+          "downloadCount": 159
         }
       ],
       "description": "던전 탐색 RPG와 연애 시뮬레이션이 섞인 PS Vita용 스파이크 춘소프트 작품",
@@ -111,14 +111,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-      "downloadCount": 167,
+      "downloadCount": 169,
       "downloadCountOffset": 8,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/aselia-v1.0.0",
       "releaseName": "[PSP] 영원의 아세리아 -이 대지의 끝에서- (永遠のアセリア -この大地の果てで-) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-17T16:37:54Z",
       "updated": "2026-12-18",
       "publicBuilds": 1,
-      "totalDownloads": 167,
+      "totalDownloads": 169,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -130,7 +130,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/aselia-v1.0.0/Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Eien_no_Aselia_v1.0.0.zip",
-          "downloadCount": 167
+          "downloadCount": 169
         }
       ],
       "description": "지도 위에서 부대를 편성하고 거점을 공략하는 판타지 전략 시뮬레이션 RPG",
@@ -176,14 +176,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
-      "downloadCount": 119,
+      "downloadCount": 121,
       "downloadCountOffset": 7,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/souleater-v1.0.0",
       "releaseName": "[PSP] 소울 이터: 배틀 레조넌스 (ソウルイーター バトルレゾナンス) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-16T16:32:23Z",
       "updated": "2026-12-17",
       "publicBuilds": 1,
-      "totalDownloads": 119,
+      "totalDownloads": 121,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -195,7 +195,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/souleater-v1.0.0/Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Soul_Eater_Battle_Resonance_v1.0.0.zip",
-          "downloadCount": 119
+          "downloadCount": 121
         }
       ],
       "description": "「소울 이터」 원작의 2.5D 대전 격투",
@@ -239,14 +239,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
-      "downloadCount": 141,
+      "downloadCount": 143,
       "downloadCountOffset": 5,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/macrossace-v1.0.0",
       "releaseName": "[PSP] 마크로스 에이스 프론티어 (マクロスエースフロンティア) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-16T02:29:35Z",
       "updated": "2026-12-16",
       "publicBuilds": 1,
-      "totalDownloads": 141,
+      "totalDownloads": 143,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -258,7 +258,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/macrossace-v1.0.0/Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Macross_Ace_Frontier_v1.0.0.zip",
-          "downloadCount": 141
+          "downloadCount": 143
         }
       ],
       "description": "「마크로스」 시리즈의 3D 비행 슈팅",
@@ -452,14 +452,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
-      "downloadCount": 417,
+      "downloadCount": 418,
       "downloadCountOffset": 402,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/lightfantasy2-v1.0.0",
       "releaseName": "[SFC] 라이트 판타지 II (Light Fantasy II) 한글 패치 v1.0.0",
       "releasePublishedAt": "2026-12-07T16:53:05Z",
       "updated": "2026-12-08",
       "publicBuilds": 1,
-      "totalDownloads": 417,
+      "totalDownloads": 418,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -471,7 +471,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/lightfantasy2-v1.0.0/Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_Light_Fantasy_II_v1.0.0.zip",
-          "downloadCount": 417
+          "downloadCount": 418
         }
       ],
       "description": "전작 몇 세기 뒤의 세계에서 몬스터를 동료로 삼는 톤킨하우스의 판타지 RPG",
@@ -1685,14 +1685,14 @@
       "version": "v1.0.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/tomato-v1.0.0/TomatoAdventure_KrPatcher_v1.0.0.zip",
       "downloadAsset": "TomatoAdventure_KrPatcher_v1.0.0.zip",
-      "downloadCount": 322,
+      "downloadCount": 323,
       "downloadCountOffset": 306,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/tomato-v1.0.0",
       "releaseName": "[GBA] 토마토 어드벤처 / 한글 패치 ",
       "releasePublishedAt": "2026-11-10T12:10:58Z",
       "updated": "2026-11-10",
       "publicBuilds": 1,
-      "totalDownloads": 322,
+      "totalDownloads": 323,
       "releaseHistory": [
         {
           "version": "v1.0.0",
@@ -1704,7 +1704,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/tomato-v1.0.0/TomatoAdventure_KrPatcher_v1.0.0.zip",
           "downloadAsset": "TomatoAdventure_KrPatcher_v1.0.0.zip",
-          "downloadCount": 322
+          "downloadCount": 323
         }
       ],
       "description": "토마토 왕국을 노리는 악당에 맞서는 GBA용 RPG",
@@ -2859,14 +2859,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
       "downloadAsset": "TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
-      "downloadCount": 1075,
+      "downloadCount": 1077,
       "downloadCountOffset": 1050,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/JingujiAD-v0.9.0",
       "releaseName": "[PSP] 탐정 진구지 사부로: 재와 다이아몬드 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-09T03:02:35Z",
       "updated": "2026-10-09",
       "publicBuilds": 1,
-      "totalDownloads": 1075,
+      "totalDownloads": 1077,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -2878,7 +2878,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/JingujiAD-v0.9.0/TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
           "downloadAsset": "TJS_HaiToDiamond_Korean_Patcher_v0.9.0.zip",
-          "downloadCount": 1075
+          "downloadCount": 1077
         }
       ],
       "description": "가부키초를 무대로 여러 의뢰와 인물의 이해관계가 교차하는 하드보일드 추리 어드벤처",
@@ -3174,14 +3174,14 @@
       "version": "v0.9.0",
       "download": "https://github.com/ievy3/korean_patches/releases/download/SuikodenTHT-v0.9.0/Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
       "downloadAsset": "Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
-      "downloadCount": 996,
+      "downloadCount": 997,
       "downloadCountOffset": 981,
       "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/SuikodenTHT-v0.9.0",
       "releaseName": "[PSP] 환상수호전 이어지는 백 년의 시간 한글 패치 v0.9.0",
       "releasePublishedAt": "2026-10-03T07:27:19Z",
       "updated": "2026-10-03",
       "publicBuilds": 1,
-      "totalDownloads": 996,
+      "totalDownloads": 997,
       "releaseHistory": [
         {
           "version": "v0.9.0",
@@ -3193,7 +3193,7 @@
           "prerelease": true,
           "download": "https://github.com/ievy3/korean_patches/releases/download/SuikodenTHT-v0.9.0/Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
           "downloadAsset": "Noctil_Patchworks_Offline_SuikodenTHT_v0.9.0.zip",
-          "downloadCount": 996
+          "downloadCount": 997
         }
       ],
       "description": "요구하는 것은 질서인가, 자유인가. 시간을 넘어 방어되는 새로운 백만 세계의 이야기.",

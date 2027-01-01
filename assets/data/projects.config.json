@@ -489,12 +489,29 @@
   {
     "slug": "nichijou-uchuujin",
     "title": "일상 (우주인)",
-    "status": "planned",
-    "image": "/korean_patches/assets/images/nichijou-uchuujin/official-cover.webp",
-    "imageAlt": "일상 (우주인) 일본판 PSP 패키지",
     "platform": "PSP",
     "genre": "어드벤처",
-    "subgenre": "코미디"
+    "subgenre": "코미디",
+    "image": "/korean_patches/assets/images/nichijou-uchuujin/2027-01-01-title-ko.webp",
+    "imageAlt": "일상 (우주인) 한글 타이틀 화면",
+    "type": "한국어 패치",
+    "releasePrefix": "nichijou-",
+    "description": "만화·애니메이션 「일상」을 바탕으로 한 PSP용 코미디 어드벤처",
+    "keywords": [
+      "일상",
+      "일상 우주인",
+      "日常",
+      "日常（宇宙人）",
+      "nichijou",
+      "아라이 케이이치",
+      "psp"
+    ],
+    "releaseRepository": "ievy3/korean_patches",
+    "stage": 6,
+    "updated": "2027-01-01",
+    "verification": [
+      "PPSSPP"
+    ]
   },
   {
     "slug": "marvel-ultimate-alliance",

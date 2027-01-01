@@ -9,18 +9,6 @@ let showAllProjects = false;
 // BEGIN fallback projects
 const fallbackProjects = [
   {
-    "title": "일상 (우주인)",
-    "slug": "nichijou-uchuujin",
-    "image": "/korean_patches/assets/images/nichijou-uchuujin/official-cover.webp",
-    "imageAlt": "일상 (우주인) 일본판 PSP 패키지",
-    "platform": "PSP",
-    "genre": "어드벤처",
-    "subgenre": "코미디",
-    "status": "planned",
-    "statusLabel": "작업 예정",
-    "updated": ""
-  },
-  {
     "title": "하트커넥트: 예지랜덤",
     "slug": "kokoro-connect-yochi-random",
     "image": "/korean_patches/assets/images/kokoro-connect-yochi-random/official-cover.webp",
@@ -31,6 +19,44 @@ const fallbackProjects = [
     "status": "planned",
     "statusLabel": "작업 예정",
     "updated": ""
+  },
+  {
+    "title": "일상 (우주인)",
+    "href": "/korean_patches/projects/nichijou-uchuujin/",
+    "image": "/korean_patches/assets/images/nichijou-uchuujin/2027-01-01-title-ko.webp",
+    "imageAlt": "일상 (우주인) 한글 타이틀 화면",
+    "imageFit": "cover",
+    "platform": "PSP",
+    "genre": "어드벤처",
+    "subgenre": "코미디",
+    "type": "한국어 패치",
+    "status": "public",
+    "statusLabel": "베타 공개",
+    "stage": 6,
+    "version": "v1.0.0",
+    "updated": "2027-01-01",
+    "download": "https://github.com/ievy3/korean_patches/releases/download/nichijou-v1.0.0/Noctil_Patchworks_Offline_Nichijou_Uchuujin_KO_v1.0.0.zip",
+    "releaseUrl": "https://github.com/ievy3/korean_patches/releases/tag/nichijou-v1.0.0",
+    "releasePublishedAt": "2027-01-01T11:36:45Z",
+    "totalDownloads": 0,
+    "description": "만화·애니메이션 「일상」을 바탕으로 한 PSP용 코미디 어드벤처",
+    "keywords": [
+      "일상",
+      "일상 우주인",
+      "日常",
+      "日常（宇宙人）",
+      "nichijou",
+      "아라이 케이이치",
+      "psp"
+    ],
+    "verification": [
+      "PPSSPP"
+    ],
+    "latestWorklog": {
+      "date": "2027-01-01",
+      "title": "시험 플레이 수정과 1.0.0 공개",
+      "href": "/korean_patches/projects/nichijou-uchuujin/updates/2027-01-01.html"
+    }
   },
   {
     "title": "컨셉션 II: 칠성의 인도와 마즐의 악몽",

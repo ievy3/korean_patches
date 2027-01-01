@@ -25,12 +25,13 @@
 ## Projects
 
 <!-- BEGIN projects (scripts/build-site-files.mjs가 projects.generated.json으로 자동 갱신합니다) -->
-현재 공개 허브에서 관리하는 프로젝트는 **53개**입니다(공개 50 · 작업 중 3). 버전은 공개된 최신 배포본 기준입니다.
+현재 공개 허브에서 관리하는 프로젝트는 **54개**입니다(공개 51 · 작업 중 3). 버전은 공개된 최신 배포본 기준입니다.
 
 
 <details>
-<summary><b>공개 50개</b></summary>
+<summary><b>공개 51개</b></summary>
 
+- [일상 (우주인)](https://ievy3.github.io/korean_patches/projects/nichijou-uchuujin/) (PSP) — **v1.0.0** · 베타 공개
 - [컨셉션 II: 칠성의 인도와 마즐의 악몽](https://ievy3.github.io/korean_patches/projects/conception-2/) (PS Vita) — **v0.9.1** · 베타 공개
 - [영원의 아세리아 -이 대지의 끝에서-](https://ievy3.github.io/korean_patches/projects/eien-no-aselia/) (PSP) — **v1.0.0** · 베타 공개
 - [소울 이터: 배틀 레조넌스](https://ievy3.github.io/korean_patches/projects/soul-eater-battle-resonance/) (PSP) — **v1.0.0** · 베타 공개
@@ -94,9 +95,8 @@
 </details>
 
 <details>
-<summary><b>작업 예정 2개</b></summary>
+<summary><b>작업 예정 1개</b></summary>
 
-- 일상 (우주인) (PSP)
 - 하트커넥트: 예지랜덤 (PSP)
 
 </details>
